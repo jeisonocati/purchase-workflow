@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_eresponse_bugs_list" model="ir.ui.view">
+        <field name="name">eresponse.bugs.list</field>
+        <field name="model">eresponse.bugs</field>
+        <field name="arch" type="xml">
+            <list string="Response Errors" create="false">
+                <field name="code"/>
+                <field name="type"/>
+                <field name="description"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_eresponse_bugs_form" model="ir.ui.view">
+        <field name="name">eresponse.bugs.form</field>
+        <field name="model">eresponse.bugs</field>
+        <field name="arch" type="xml">
+            <form string="Response Error" create="false">
+                <sheet>
+                    <group>
+                        <field name="code"/>
+                        <field name="type"/>
+                        <field name="description"/>
+                    </group>
+                    <group>
+                        <field name="send_id"/>
+                        <field name="send_ds_id"/>
+                        <field name="event_id"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_etype_event_list" model="ir.ui.view">
+        <field name="name">etype.event.list</field>
+        <field name="model">etype.event</field>
+        <field name="arch" type="xml">
+            <list string="Event Types">
+                <field name="code"/>
+                <field name="name"/>
+                <field name="document_type"/>
+                <field name="code_prefix_file"/>
+                <field name="sequence_id"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_etype_event_form" model="ir.ui.view">
+        <field name="name">etype.event.form</field>
+        <field name="model">etype.event</field>
+        <field name="arch" type="xml">
+            <form string="Event Type">
+                <sheet>
+                    <group>
+                        <field name="code"/>
+                        <field name="name"/>
+                        <field name="document_type"/>
+                    </group>
+                    <group>
+                        <field name="code_prefix_file"/>
+                        <field name="sequence_id"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_move_line_tax_list" model="ir.ui.view">
+        <field name="name">move.line.tax.list</field>
+        <field name="model">move.line.tax</field>
+        <field name="arch" type="xml">
+            <list string="Move Line Taxes" create="false">
+                <field name="move_id"/>
+                <field name="line_id"/>
+                <field name="tax_id"/>
+                <field name="percent"/>
+                <field name="base"/>
+                <field name="amount"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_move_line_tax_form" model="ir.ui.view">
+        <field name="name">move.line.tax.form</field>
+        <field name="model">move.line.tax</field>
+        <field name="arch" type="xml">
+            <form string="Move Line Tax" create="false">
+                <sheet>
+                    <group>
+                        <field name="move_id"/>
+                        <field name="line_id"/>
+                        <field name="tax_id"/>
+                    </group>
+                    <group>
+                        <field name="percent"/>
+                        <field name="base"/>
+                        <field name="amount"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_type_obligation_partner_list" model="ir.ui.view">
+        <field name="name">type.obligation.partner.list</field>
+        <field name="model">type.obligation.partner</field>
+        <field name="arch" type="xml">
+            <list string="Fiscal Responsibilities">
+                <field name="partner_id"/>
+                <field name="type_id"/>
+                <field name="code"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_type_obligation_partner_form" model="ir.ui.view">
+        <field name="name">type.obligation.partner.form</field>
+        <field name="model">type.obligation.partner</field>
+        <field name="arch" type="xml">
+            <form string="Fiscal Responsibility">
+                <sheet>
+                    <group>
+                        <field name="partner_id"/>
+                        <field name="type_id"/>
+                        <field name="code"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

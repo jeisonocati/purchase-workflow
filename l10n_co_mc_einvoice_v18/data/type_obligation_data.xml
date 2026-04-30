@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="type_obligation13" model="type.obligation">
+            <field name="code">O-13</field>
+            <field name="description">Gran contribuyente</field>
+        </record>
+        <record id="type_obligation15" model="type.obligation">
+            <field name="code">O-15</field>
+            <field name="description">Autorretenedor</field>
+        </record>
+        <record id="type_obligation23" model="type.obligation">
+            <field name="code">O-23</field>
+            <field name="description">Agente de retención IVA</field>
+        </record>
+        <record id="type_obligation47" model="type.obligation">
+            <field name="code">O-47</field>
+            <field name="description">Régimen simple de tributación</field>
+        </record>
+        <record id="type_obligation99" model="type.obligation">
+            <field name="code">R-99-PN</field>
+            <field name="description">No aplica – Otros</field>
+        </record>
+    </data>
+</odoo>

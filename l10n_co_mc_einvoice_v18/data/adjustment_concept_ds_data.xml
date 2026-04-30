@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="adjustment_concept_ds_1" model="adjustment.concept.ds">
+            <field name="code">1</field>
+            <field name="name">Devolución parcial de los bienes y/o no aceptación parcial del servicio</field>
+        </record>
+        <record id="adjustment_concept_ds_2" model="adjustment.concept.ds">
+            <field name="code">2</field>
+            <field name="name">Anulación del documento soporte en adquisiciones efectuadas a sujetos no obligados a expedir factura de venta o documento equivalente</field>
+        </record>
+        <record id="adjustment_concept_ds_3" model="adjustment.concept.ds">
+            <field name="code">3</field>
+            <field name="name">Rebaja o descuento parcial o total</field>
+        </record>
+        <record id="adjustment_concept_ds_4" model="adjustment.concept.ds">
+            <field name="code">4</field>
+            <field name="name">Ajuste de precio</field>
+        </record>
+        <record id="adjustment_concept_ds_5" model="adjustment.concept.ds">
+            <field name="code">5</field>
+            <field name="name">Otros</field>
+        </record>
+    </data>
+</odoo>

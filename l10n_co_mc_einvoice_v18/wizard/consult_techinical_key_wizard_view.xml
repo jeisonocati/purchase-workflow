@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="consult_technical_wizard_form" model="ir.ui.view">
+            <field name="name">consult.technical.key.wizard.view.form</field>
+            <field name="model">consult.technical.key.wizard</field>
+            <field name="type">form</field>
+            <field name="arch" type="xml">
+                <form string="Consult Technical Key Wizard">
+                    <sheet>
+                        <field name="text" readonly="1"/>                                              
+                    </sheet>
+                    <footer>
+                        <button string="Cerrar" special="cancel" class="oe_highlight"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+    </data>
+</odoo>

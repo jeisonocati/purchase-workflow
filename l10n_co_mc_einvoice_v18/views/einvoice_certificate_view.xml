@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<record id="einvoice_certificate_view_form" model="ir.ui.view">
+		<field name="name">einvoice.certificate.form</field>
+		<field name="model">einvoice.certificate</field>
+		<field name="arch" type="xml">
+			<form string="Certificates">
+				<header>
+					<button string="Valid" name="action_valid_cert" type="object" invisible="state != 'draft'" class="oe_highlight"/>
+					<button string="Draft" name="action_draft_cert" type="object" invisible="state != 'valid'" class="oe_highlight"/>
+					<field name="state" widget="statusbar"/>
+				</header>
+				<sheet>
+					<div class="oe_title" name="title" invisible="state == 'draft'" readonly="state != 'draft'">
+						<label for="name" class="oe_edit_only"/>
+						<h1>
+							<field name="name" placeholder="Certificate name" readonly="state != 'draft'"/>
+						</h1>
+					</div>
+					<group>
+						<group>
+							<field name="cert_file" required="1" readonly="state != 'draft'"/>
+							<field name="pem_file" required="1" readonly="state != 'draft'"/>
+							<field name="cert_pass" password="True" required="1" readonly="state != 'draft'" />
+							<field name="subject_c" invisible="state == 'draft'" readonly="state != 'draft'" />
+							<field name="subject_title" invisible="state == 'draft'" readonly="state != 'draft'" />
+							<field name="subject_common_name" invisible="state == 'draft'" readonly="state != 'draft'" />
+							<field name="issuer_serial_number" invisible="state == 'draft'" readonly="state != 'draft'" />
+							<field name="issuer_email_address" invisible="state == 'draft'" readonly="state != 'draft'" />
+						</group>
+						<group>
+							<field name="date_start" invisible="state == 'draft'" readonly="state != 'draft'" />
+							<field name="date_end" invisible="state == 'draft'" readonly="state != 'draft'"/>
+							<field name="company_id" groups="base.group_multi_company"/>
+							<field name="issuer_organization" invisible="state == 'draft'" readonly="state != 'draft'" />
+							<field name="subject_serial_number" invisible="state == 'draft'" readonly="state != 'draft'" />
+							<field name="subject_email_address" invisible="state == 'draft'" readonly="state != 'draft'" />
+							<field name="issuer_country" invisible="state == 'draft'" readonly="state != 'draft'" />
+							<field name="cert_serial_number" invisible="state == 'draft'" readonly="state != 'draft'" />
+							<field name="cert_signature_algor" invisible="state == 'draft'" readonly="state != 'draft'" />
+						</group>
+					</group>
+				</sheet>
+			</form>
+		</field>
+	</record>
+
+	<record id="einvoice_certificate_view_tree" model="ir.ui.view">
+		<field name="name">einvoice.certificate.tree</field>
+		<field name="model">einvoice.certificate</field>
+		<field name="arch" type="xml">
+			<list string="Certificates" >
+				<field name="name"/>
+				<field name="date_start"/>
+				<field name="date_end"/>
+				<field name="state"/>
+			</list>
+		</field>
+	</record>
+
+	<record id="einvoice_certificate_view_filter" model="ir.ui.view">
+		<field name="name">einvoice.certificate.filter</field>
+		<field name="model">einvoice.certificate</field>
+		<field name="arch" type="xml">
+			<search string="Search Certificate">
+				<field name="name" string="Name" filter_domain="['|', ('name','ilike',self), ('description','ilike',self)]"/>
+				<separator/>
+				<field name="description" />
+		   </search>
+		</field>
+	</record>
+
+	<record id="action_einvoice_certificate" model="ir.actions.act_window">
+		<field name="name">Certificates</field>
+		<field name="res_model">einvoice.certificate</field>
+		<field name="view_mode">list,form</field>
+        <field name="view_id" ref="einvoice_certificate_view_tree"/>
+	</record>
+
+	<menuitem
+		id="account_menu_einvoice_certificate"
+		name="Certificates"
+		action="action_einvoice_certificate"
+		parent="l10n_co_mc_einvoice_v18.account_menu_einvoice_management"
+		sequence="2"
+		groups="account.group_account_user"/>
+
+</odoo>

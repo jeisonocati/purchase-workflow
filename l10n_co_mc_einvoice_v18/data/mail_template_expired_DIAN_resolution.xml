@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <record id="resolution_expired_email" model="mail.template">
+            <field name="name">resolution_expired_email</field>
+            <field name="email_from">{{ user.email }}</field>
+            <field name="email_to">{{ ctx.get('email_to') }}</field>
+            <field name="subject">Aviso pronto vencimiento resolución DIAN</field>
+            <field name="lang">es_CO</field>
+            <field name="model_id" ref="model_ir_sequence_dian_resolution"/>
+            <field name="body_html"><![CDATA[
+                <div>Cordial saludo</div>
+                <div><br></div>
+                <div>Estimado(a) <t t-out="ctx.get('name')"/> se le informa que la resolución DIAN de número <t t-out="object.resolution_number"/> se encuentra pronta a vencer (<t t-out="object.date_to"/>), por favor hacer las respectivas diligencias. <br></div>
+                <div><br></div>]]>
+            </field>
+        </record>
+
+    </data>
+</odoo>

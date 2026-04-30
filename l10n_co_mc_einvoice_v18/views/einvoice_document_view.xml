@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<record id="einvoice_document_view_form" model="ir.ui.view">
+		<field name="name">einvoice.document.form</field>
+		<field name="model">einvoice.document</field>
+		<field name="arch" type="xml">
+			<form string="eInvoice Document" create="false" edit="false">
+				<header>
+					<button string="Do and Send Document" name="action_einvoice_generate" type="object" invisible="state not in ('no_send', 'draft', 'error')" class="oe_highlight"/>
+					<button string="AttachedDocument XML Download" type="object" name="get_xml_file_attachment" invisible="state not in ('send', 'done', 'error', 'no_send')" />
+					<button string="Applicatión Response XML" type="object" name="get_application_response_xml" invisible="state not in ('send', 'done', 'error', 'no_send')" />
+					<button string="Attached Document XML" type="object" name="get_attached_document_xml" invisible="state not in ('send', 'done', 'error', 'no_send')" />
+					<button string="XML Download" type="object" name="get_xml_file" invisible="state not in ('send', 'done', 'error', 'no_send')" />
+					<button string="ZIP Download" type="object" name="get_zip_file" invisible="state not in ('send', 'done', 'no_send')" />
+					<button string="Validar" type="object" name="get_status_validation" invisible="state not in ('send', 'error')" class="oe_highlight"/>										
+					<field name="state" widget="statusbar" statusbar_visible="no_send,error,send,done"/>
+				</header>
+				<sheet>
+                    <div class="oe_title">
+                        <label for="invoice_id" class="oe_edit_only"/>
+                        <h1>
+                            <field name="invoice_id" placeholder="Invoice"/>
+                        </h1>
+                    </div>				
+					<group>
+						<group>
+							<field name="name" readonly="1" />
+							<field name="einvoice_date" readonly="1" />
+							<field name="dian_receipt" />
+							<field name="type_document_id" />
+						</group>
+                        <group>
+                            <div class="oe_right">
+                                <field name='QR_code' widget="image" class="oe_avatar" force_save="1" readonly="1"/>
+                            </div>
+                        </group>						
+						<!-- <group>
+							<field name="invoice_id" readonly="1" />
+						</group> -->
+					</group>
+					<group>
+						<field name="code_cufe" force_save="1" readonly="1" string='CUFE'/>
+						<field name="cufe_no_format" force_save="1" readonly="1" string='CUFE NO FORMAT'/>
+						<field name="code_cude" force_save="1" readonly="1" string='CUDE'/>
+						<field name="url_dian_invoice" force_save="1" readonly="1" string='URL' widget="url"/>
+					</group>
+				  <notebook>
+					<page string="Bugs">
+						<field name="bug_ids" widget="one2many_list" readonly="1">
+							<list editable="bottom">
+								<field name="description"/>
+								<field name="code"/>
+							</list>
+						</field>
+					</page>
+					<page string="XML">
+						<group>
+							<field name='xml_document'/>
+						</group>
+					</page>
+					<page string="AttachedDocument XML">
+						<field name='attachedxml'/>
+						<group>
+							<field name='attached_document_xml'/>
+						</group>
+					</page>
+					<page string="ApplicationResponse XML">
+						<field name='name_response_document'/>
+						<group>
+							<field name='response_document_xml'/>
+						</group>
+					</page>
+				  </notebook>
+				</sheet>
+						<chatter reload_on_attachment="True"/>
+				</form>
+		</field>
+	</record>
+
+	<record id="einvoice_document_view_tree" model="ir.ui.view">
+		<field name="name">einvoice.document.tree</field>
+		<field name="model">einvoice.document</field>
+		<field name="arch" type="xml">
+			<list string="eInvoice Document" create="false">
+				<field name="type_document_id"/>
+				<field name="invoice_id"/>
+				<field name="state"/>
+				<field name="dian_receipt"/>
+			</list>
+		</field>
+	</record>
+
+	<record id="action_einvoice_document" model="ir.actions.act_window">
+		<field name="name">eInvoice Document</field>
+		<field name="res_model">einvoice.document</field>
+		<field name="view_mode">list,form</field>
+	</record>
+	
+	<menuitem
+		id="hr_menu_einvoice_document"
+		name="eInvoice Document"
+		action="action_einvoice_document"
+		parent="account.menu_finance_receivables"
+		sequence="120"
+		groups="account.group_account_user"/>		
+</odoo>

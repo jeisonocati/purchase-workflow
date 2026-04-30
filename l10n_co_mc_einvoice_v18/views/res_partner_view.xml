@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+
+    <record id="view_partner_form_fe" model="ir.ui.view">
+        <field name="name">res.partner.form.fe</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='website']" position="before">
+                <field name="email_fe" widget="email" placeholder="e.g. info@example.com,account@company.com"/>
+            </xpath>
+            <xpath expr="//page[@name='sales_purchases']" position="after">
+                <page name="einvoice" string="eInvoice">
+                    <group name="container_row_2">
+                        <group string="eInvoice" name="einvoice" >
+                            <field name="type_operation" />
+                            <field name="type_operation_ds" />
+                            <field name="einvice_payment_id" />
+                        </group>
+                        <group string="Fiscal responsibilities" name="obligation" groups="account.group_account_invoice">
+                            <field name="obligation_ids" nolabel="1" colspan="2">
+                                <list editable="bottom">
+                                    <field name="type_id"/>
+                                    <field name="code"/>
+                                </list>
+                                <form string="Fiscal Responsibility">
+                                    <sheet>
+                                        <group>
+                                            <field name="type_id"/>
+                                            <field name="code"/>
+                                        </group>
+                                    </sheet>
+                                </form>
+                            </field>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

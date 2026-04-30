@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<record id="connection_server_view_form" model="ir.ui.view">
+		<field name="name">connection.server.form</field>
+		<field name="model">connection.server</field>
+		<field name="arch" type="xml">
+			<form string="Connection Server">
+				<header>
+					<button string="Active" name="active_connect_server" type="object" invisible="state != 'draft'" class="oe_highlight"/>
+					<button string="Inactive" name="inactive_connect_server" type="object" invisible="state != 'active'" />
+					<button string="Draft" name="draft_connect_server" type="object" invisible="state != 'active'" />
+					<field name="state" widget="statusbar"/>
+				</header>
+					<sheet>
+						<div class="oe_title" name="title">
+							<label for="name" class="oe_edit_only"/>
+							<h1>
+								<field name="name" placeholder="Name Connection" readonly="state != 'draft'" />
+							</h1>
+						</div>
+						<group string="Connection">
+							<group name="connection_left">
+								<field name="type" readonly="state != 'draft'"/>
+								<field name="software_code" readonly="state != 'draft'"/>
+								<field name="company_id" groups="base.group_multi_company" readonly="state != 'draft'"/>
+							</group>
+							<group name="connection_right">
+								<field name="pin_software" readonly="state != 'draft'"  password="True" />
+								<field name="test_set_id" readonly="state != 'draft'" invisible="type == '1'" required="type == '2'"/>
+								<field name="certificate_id" domain="[('state', '=', 'valid')]" readonly="state != 'draft'" />
+							</group>
+						</group>
+						<group string="Technical Settings">
+							<field name="connection_url" readonly="state != 'draft'"/>
+							<field name="sequence_id" readonly="state != 'draft'"/>
+						</group>
+					</sheet>
+					<chatter reload_on_attachment="True"/>
+				</form>
+		</field>
+	</record>
+
+	<record id="connection_server_view_tree" model="ir.ui.view">
+		<field name="name">connection.server.tree</field>
+		<field name="model">connection.server</field>
+		<field name="arch" type="xml">
+			<list string="Connection Server" >
+				<field name="name"/>
+				<field name="type"/>
+				<field name="state"/>
+			</list>
+		</field>
+	</record>
+
+	<record id="action_connection_server" model="ir.actions.act_window">
+		<field name="name">Connection Server</field>
+		<field name="res_model">connection.server</field>
+		<field name="view_mode">list,form</field>
+        <field name="view_id" ref="connection_server_view_tree"/>
+	</record>
+
+	<menuitem
+		id="account_menu_einvoice_management"
+		name="Management"
+		parent="l10n_co_mc_einvoice_v18.account_menu_einvoice"
+		sequence="0"
+		groups="account.group_account_user"/>
+
+	<menuitem
+		id="account_menu_einvoice_connect_server"
+		name="Connection Server"
+		action="action_connection_server"
+		parent="l10n_co_mc_einvoice_v18.account_menu_einvoice_management"
+		sequence="1"
+		groups="account.group_account_user"/>
+	
+</odoo>

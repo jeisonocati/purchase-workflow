@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+	<record id="view_account_journal_form_sequence" model="ir.ui.view">
+		<field name="name">account.journal.form.sequence</field>
+		<field name="model">account.journal</field>
+		<field name="inherit_id" ref="account.view_account_journal_form"/>
+		<field name="arch" type="xml">
+			<xpath expr="//field[@name='refund_sequence']" position="attributes">
+				<attribute name="invisible">True</attribute>
+			</xpath>
+			<xpath expr="//field[@name='code']" position="after">
+
+				<field name="sequence_number_next" force_save="1" readonly="1"/>
+				<field name="sequence_id" required="1" groups="account.group_account_readonly"/>
+
+
+				<field name="refund_sequence"
+					 invisible="type not in ['sale', 'purchase']"
+						groups="account.group_account_readonly"/>
+
+
+				<field name="refund_sequence_number_next" style="padding-right: 1.0em" force_save="1" readonly="1" invisible="(type not in ['sale', 'purchase'] or not refund_sequence)"/>
+				<field name="refund_sequence_id" required="0" groups="account.group_account_readonly" invisible="(type not in ['sale', 'purchase'] or not refund_sequence)"/>
+
+			</xpath>
+
+			<xpath expr="//form/sheet/notebook/page[@name='advanced_settings']" position="inside">
+				<group string="eInvoice" name="eInvoice" priority="1" invisible="type not in ('sale', 'purchase', 'sale_refund')">
+					<field name="einvoice_journal" />
+					<field name="type_document_id" invisible="not einvoice_journal"/>
+					<field name="method_send" invisible="not einvoice_journal"/>
+				</group>
+			</xpath>
+
+			<xpath expr="//form/sheet/group/group[2]" position="after">
+				<group>
+					<button string="Consultar Resolución" class="oe_highlight" type="object" name="send_xml" invisible="type != 'sale' or not einvoice_journal"/>
+				</group>
+			</xpath>
+		</field>
+	</record>
+</odoo>

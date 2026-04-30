@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <data noupdate="1">
+
+        <record id="type_edocumentfe" model="type.edocument">
+            <field name="name">Factura Electrónica de Venta</field>
+            <field name="ecode">01</field>
+            <field name="sequence">1</field>
+            <field name="display_type">document</field>
+            <field name="document_type">invoice</field>
+            <field name="code_prefix_file">fv</field>
+        </record>
+
+        <record id="type_edocumentfe02" model="type.edocument">
+            <field name="name">Factura electrónica de venta ‐exportación</field>
+            <field name="ecode">02</field>
+            <field name="sequence">2</field>
+            <field name="display_type">document</field>
+            <field name="document_type">invoice_export</field>
+            <field name="code_prefix_file">fv</field>
+        </record>
+
+        <record id="type_edocumentfe03" model="type.edocument">
+            <field name="name">Instrumento electrónico de transmisión – tipo 03</field>
+            <field name="ecode">03</field>
+            <field name="sequence">3</field>
+            <field name="display_type">document</field>
+            <field name="document_type">type03</field>
+        </record>
+
+        <record id="type_edocumentfe04" model="type.edocument">
+            <field name="name">Factura electrónica de Venta ‐ tipo 04</field>
+            <field name="ecode">04</field>
+            <field name="sequence">4</field>
+            <field name="display_type">document</field>
+            <field name="document_type">type04</field>
+        </record>
+
+        <record id="type_edocumentnc" model="type.edocument">
+            <field name="name">Nota Crédito</field>
+            <field name="ecode">91</field>
+            <field name="sequence">5</field>
+            <field name="display_type">document</field>
+            <field name="document_type">credit_note</field>
+            <field name="code_prefix_file">face_c</field>
+        </record>
+
+        <record id="type_edocumentnd" model="type.edocument">
+            <field name="name">Nota Débito</field>
+            <field name="ecode">92</field>
+            <field name="sequence">6</field>
+            <field name="display_type">document</field>
+            <field name="document_type">debit_note</field>
+            <field name="code_prefix_file">face_d</field>
+        </record>
+
+        <record id="type_edocumentfe5" model="type.edocument">
+            <field name="name">Documento soporte en adquisiciones efectuadas a sujetos no obligados a expedir factura o documento equivalente</field>
+            <field name="ecode">05</field>
+            <field name="sequence">7</field>
+            <field name="display_type">document</field>
+            <field name="document_type">ds</field>
+        </record>
+
+        <record id="type_edocumentfe95" model="type.edocument">
+            <field name="name">Nota de ajuste al documento soporte en adquisiciones efectuadas a sujetos no obligados a expedir factura o documento equivalente</field>
+            <field name="ecode">95</field>
+            <field name="sequence">8</field>
+            <field name="display_type">document</field>
+            <field name="document_type">nds</field>
+        </record>
+
+        <record id="type_edocumentfe96" model="type.edocument">
+            <field name="name">Eventos (ApplicationResponse)</field>
+            <field name="ecode">96</field>
+            <field name="sequence">9</field>
+            <field name="display_type">document</field>
+            <field name="document_type">event</field>
+        </record>
+
+        <record id="type_event02" model="type.edocument">
+            <field name="name">Documento electrónico tipo ApplicationResponse</field>
+            <field name="ecode">02</field>
+            <field name="sequence">10</field>
+            <field name="display_type">event</field>
+            <field name="document_type">event</field>
+            <field name="event_type">02</field>
+        </record>
+
+        <record id="type_event04" model="type.edocument">
+            <field name="name">Documento electrónico tipo ApplicationResponse – Documento Rechazado por la DIAN</field>
+            <field name="ecode">04</field>
+            <field name="sequence">11</field>
+            <field name="display_type">event</field>
+            <field name="document_type">event</field>
+            <field name="event_type">04</field>
+        </record>
+
+        <record id="type_event030" model="type.edocument">
+            <field name="name">Documento electrónico tipo ApplicationResponse ‐ Acuse de recibo de Factura Electrónica de Venta</field>
+            <field name="ecode">030</field>
+            <field name="sequence">12</field>
+            <field name="display_type">event</field>
+            <field name="event_type">030</field>
+            <field name="document_type">event</field>
+            <field name="code_prefix_file">ar</field>
+        </record>
+
+        <record id="type_event031" model="type.edocument">
+            <field name="name">Documento electrónico tipo ApplicationResponse ‐ Reclamo de la Factura Electrónica de Venta</field>
+            <field name="ecode">032</field>
+            <field name="sequence">13</field>
+            <field name="display_type">event</field>
+            <field name="document_type">event</field>
+            <field name="event_type">032</field>
+        </record>
+
+        <record id="type_event032" model="type.edocument">
+            <field name="name">Documento electrónico tipo ApplicationResponse ‐ Recibo del bien o prestación del servicio</field>
+            <field name="ecode">032</field>
+            <field name="sequence">14</field>
+            <field name="display_type">event</field>
+            <field name="document_type">event</field>
+            <field name="event_type">032</field>
+        </record>
+
+        <record id="type_event033" model="type.edocument">
+            <field name="name">Documento electrónico tipo ApplicationResponse ‐ Aceptación expresa</field>
+            <field name="ecode">033</field>
+            <field name="sequence">15</field>
+            <field name="display_type">event</field>
+            <field name="document_type">event</field>
+            <field name="event_type">033</field>
+        </record>
+
+        <record id="type_event034" model="type.edocument">
+            <field name="name">Documento electrónico tipo ApplicationResponse ‐ Aceptación Tácita</field>
+            <field name="ecode">034</field>
+            <field name="sequence">16</field>
+            <field name="display_type">event</field>
+            <field name="document_type">event</field>
+            <field name="event_type">034</field>
+        </record>
+
+    </data>
+
+</odoo>

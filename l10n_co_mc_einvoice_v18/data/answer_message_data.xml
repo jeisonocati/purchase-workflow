@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="answer_message100_1" model="answer.message">
+            <field name="code">100</field>
+            <field name="name">Error al procesar la solicitud WS entrante:</field>
+            <field name="description">Esto obedece a una falla en el sistema de componente DIAN, se debe escalar al administrador de la aplicación</field>
+            <field name="answer">RECHAZADA</field>
+        </record>
+        <record id="answer_message100_2" model="answer.message">
+            <field name="code">100</field>
+            <field name="name">Error [" + e.getMessage() + "] inesperado al procesar la solicitud WS entrante</field>
+            <field name="description">Esto obedece a una falla en el sistema de componente DIAN, se debe escalar al administrador de la aplicación</field>
+            <field name="answer">RECHAZADA</field>
+        </record>
+        <record id="answer_message100_3" model="answer.message">
+            <field name="code">100</field>
+            <field name="name">El ejemplar no se pudo acceder</field>
+            <field name="description">Esto obedece a una falla en el sistema de componente DIAN, se debe escalar al administrador de la aplicación</field>
+            <field name="answer">RECHAZADA</field>
+        </record>
+        <record id="answer_message100_4" model="answer.message">
+            <field name="code">100</field>
+            <field name="name">El formato de los datos del ejemplar recibido no es correcto: Error desconocido validar archivo ZIP</field>
+            <field name="description">Es una validación realizada al Zip.</field>
+            <field name="answer">RECHAZADA</field>
+        </record>
+        <record id="answer_message101" model="answer.message">
+            <field name="code">101</field>
+            <field name="name">El formato de los datos del ejemplar recibido no es correcto: Archivo Zip está vacío </field>
+            <field name="description">Es una validación realizada al Zip. Es común que se muestre esta respuesta cuando no se adjuntó correctamente el ejemplar de la factura o en caso de que el contenido del ZIP adjunto sea vacío. En caso de no usar MTOM, el contenido del adjunto debe codificarse en base64 e incluirse en el elemento Document. </field>
+            <field name="answer">RECHAZADA</field>
+        </record>
+        <record id="answer_message102" model="answer.message">
+            <field name="code">102</field>
+            <field name="name">El formato de los datos del ejemplar recibido no es correcto: Las entradas de directorio no están permitidos</field>
+            <field name="description">Es una validación realizada al Zip</field>
+            <field name="answer">RECHAZADA</field>
+        </record>
+        <record id="answer_message103" model="answer.message">
+            <field name="code">103</field>
+            <field name="name">El formato de los datos del ejemplar recibido no es correcto: Tamaño de archivo comprimido zip es 0 o desconocido</field>
+            <field name="description">Es una validación realizada al Zip</field>
+            <field name="answer">RECHAZADA</field>
+        </record>
+        <record id="answer_message104" model="answer.message">
+            <field name="code">104</field>
+            <field name="name">El formato de los datos del ejemplar recibido no es correcto: Sólo un archivo es permitido por archivo Zip</field>
+            <field name="description">Es una validación realizada al Zip</field>
+            <field name="answer">RECHAZADA</field>
+        </record>
+        <record id="answer_message200" model="answer.message">
+            <field name="code">200</field>
+            <field name="name">Ejemplar recibido exitosamente pasará a verificación.</field>
+            <field name="description">Es común que se muestre esta respuesta cuando la petición pasa las validaciones iniciales de estructura del documento xml e integridad entre éste y los elementos NIT, InvoiceNumber e IssueDate.</field>
+            <field name="answer">EXITOSA</field>
+        </record>
+        <record id="answer_message300" model="answer.message">
+            <field name="code">300</field>
+            <field name="name">Archivo no soportado: Solo reconoce los tipos 'Invoice', 'DebitNote' or 'CreditNote'.</field>
+            <field name="description">Es común que se muestre esta respuesta cuando se adjunta correctamente el ZIP pero este no contiene un archivo XML al interior, un posible error puede ser que se envió un archivo ZIP dentro de otro archivo ZIP, o un archivo ZIP con un contenido que no es XML o contiene un XML pero este no tiene un elemento raíz Invoice, DebitNote o CreditNote</field>
+            <field name="answer">RECHAZADA</field>
+        </record>
+        <record id="answer_message310" model="answer.message">
+            <field name="code">310</field>
+            <field name="name">El ejemplar contiene errores de validación semantica</field>
+            <field name="description">Es común que se muestre esta respuesta si el documento xml enviado no es conforme con la estructura esperada.</field>
+            <field name="answer">RECHAZADA</field>
+        </record>
+        <record id="answer_message320" model="answer.message">
+            <field name="code">320</field>
+            <field name="name">Parámetros de solicitud de servicio web, no coincide contra el archivo</field>
+            <field name="description">Es común que se muestre esta respuesta si el documento xml enviado no coincide con los valores reportados en los elementos NIT, InvoiceNumber e IssueDate.</field>
+            <field name="answer">RECHAZADA</field>
+        </record>
+        <record id="answer_message500" model="answer.message">
+            <field name="code">500</field>
+            <field name="name">Internal service error: tray again later.</field>
+            <field name="description">Este error obedece a una falla en la publicación en lacola, es error de laaplicación se debe escalaral administrador delsistema. NOTA: el documento es recibido en la plataforma para la validación posterior, cuando se restablezca el correcto funcionamiento del servicio</field>
+            <field name="answer">PENDIENTE</field>
+        </record>
+    </data>
+</odoo>

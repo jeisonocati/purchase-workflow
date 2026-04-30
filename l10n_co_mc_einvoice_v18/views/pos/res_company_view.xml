@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="view_res_company_form_fe_pos" model="ir.ui.view">
+        <field name="name">res.company.form.fe.pos</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="l10n_co_mc_einvoice_v18.view_res_company_form_fe"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='settings']" position="inside">
+                <field name="connection_pos_id" domain="[('state', '=', 'active')]" />
+            </xpath>        
+        </field>
+    </record>
+</odoo>

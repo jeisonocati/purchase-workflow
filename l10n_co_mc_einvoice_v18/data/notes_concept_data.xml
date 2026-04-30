@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="notes_concepto_out_refund_1" model="notes.concept">
+            <field name="code">1</field>
+            <field name="name">Devolución parcial de los bienes y/o no aceptación parcial del servicio</field>
+            <field name="type">out_refund</field>
+        </record>
+        <record id="notes_concepto_out_refund_2" model="notes.concept">
+            <field name="code">2</field>
+            <field name="name">Anulación de factura electrónica</field>
+            <field name="type">out_refund</field>
+        </record>
+        <record id="notes_concepto_out_refund_3" model="notes.concept">
+            <field name="code">3</field>
+            <field name="name">Rebaja o descuento parcial o total</field>
+            <field name="type">out_refund</field>
+        </record>
+        <record id="notes_concepto_out_refund_4" model="notes.concept">
+            <field name="code">4</field>
+            <field name="name">Ajuste de precio</field>
+            <field name="type">out_refund</field>
+        </record>
+        <record id="notes_concepto_out_refund_5" model="notes.concept">
+            <field name="code">5</field>
+            <field name="name">Otros</field>
+            <field name="type">out_refund</field>
+        </record>
+        <record id="notes_concepto_out_debit_1" model="notes.concept">
+            <field name="code">1</field>
+            <field name="name">Intereses</field>
+            <field name="type">out_debit</field>
+        </record>
+        <record id="notes_concepto_out_debit_2" model="notes.concept">
+            <field name="code">2</field>
+            <field name="name">Gastos por cobrar</field>
+            <field name="type">out_debit</field>
+        </record>
+        <record id="notes_concepto_out_debit_3" model="notes.concept">
+            <field name="code">3</field>
+            <field name="name">Cambio del valor</field>
+            <field name="type">out_debit</field>
+        </record>
+        <record id="notes_concepto_out_debit_4" model="notes.concept">
+            <field name="code">4</field>
+            <field name="name">Otros</field>
+            <field name="type">out_debit</field>
+        </record>
+    </data>
+</odoo>

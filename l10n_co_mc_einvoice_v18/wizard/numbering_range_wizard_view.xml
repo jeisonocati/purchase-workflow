@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="numbering_range_wizard_form" model="ir.ui.view">
+            <field name="name">numbering.range.wizard</field>
+            <field name="model">numbering.range.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Numbering Range Wizard">
+                    <sheet>
+                        <group col="3" string="Clave Técnica">
+                            <group>
+                                <field name="resolution_number" force_save="1" readonly="1"/>
+                            </group>
+                            <group>
+                                <field name="date_from" force_save="1" readonly="1"/>
+                                <field name="date_to" force_save="1" readonly="1"/>
+                            </group>
+                            <group>
+                                <span colspan="2">Una vez el contribuyente se encuentra Habilitado y haya solicitado los rangos de numeración podrá ir a consultar la clave técnica </span>
+                                <span colspan="2">a través del web service GetNumberingRange en el ambiente de Operación</span>
+                            </group>
+                        </group>                        
+                    </sheet>
+                    <footer>
+                        <button string="Consultar Clave Técnica" name="do_numbering_range" type="object" default_focus="1" class="oe_highlight"/>
+                        <button string="Cancel" special="cancel" class="oe_highlight"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_numbering_range_wizard" model="ir.actions.act_window">
+            <field name="name">Numbering Range Wizard</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">numbering.range.wizard</field>
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="numbering_range_wizard_form"/>
+            <field name="context">{}</field>
+            <field name="target">new</field>
+        </record>
+
+    </data>
+</odoo>

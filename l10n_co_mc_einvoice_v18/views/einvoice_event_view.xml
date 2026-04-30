@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<record id="einvoice_event_view_form" model="ir.ui.view">
+		<field name="name">einvoice.event.form</field>
+		<field name="model">einvoice.event</field>
+		<field name="arch" type="xml">
+			<form string="Event" create="false" edit="false">
+				<header>
+					<button name="get_received_bill" string="Generar Acuse de Recibo" type="object" 
+								class="btn btn-default" icon="fa-table" invisible="(state_event not in ('registered',) or state == 'send')"/>
+					<button name="get_reception_bill" string="Recibo del bien o prestación del servicio" type="object" 
+								class="btn btn-default" icon="fa-table" invisible="(state_event not in ('received',) or state == 'send')"/>
+					<field name="state" widget="statusbar" />
+				</header>
+				<sheet>
+					<group>
+						<group>
+							<field name="number" force_save="1" readonly="1"/>
+							<field name="account_move_id" force_save="1" readonly="1"/>
+							<field name="name" force_save="1" readonly="1" />
+							<field name="event" force_save="1" readonly="1" />
+							<field name="send_date" force_save="1" readonly="1" />
+							<field name="color" invisible="1"/>
+						</group>
+						<group>
+							<field name="response_msj" force_save="1" readonly="1" />
+							<field name="track_id" force_save="1" readonly="1" />
+							<field name="cufe" force_save="1" readonly="1" />
+							<field name="cude_application" force_save="1" readonly="1" />
+							<field name="state_event" force_save="1" readonly="1" />
+						</group>
+					</group>
+					<group>
+						<field name="user_id" />
+						<field name="identification_number_user"  />
+						<field name="position" />
+						<field name="department" />
+					</group>					
+					<notebook>
+					<page string="Bugs">
+						<field name="bug_ids" widget="one2many_list" readonly="1">
+							<list editable="bottom">
+								<field name="description"/>
+								<field name="code"/>
+							</list>
+						</field>
+					</page>
+					<page string="XML">
+						<group>
+							<field name="xml" />
+						</group>
+					</page>
+					</notebook>					
+				</sheet>
+			</form>
+		</field>
+	</record>
+
+
+	<record id="einvoice_event_view_tree" model="ir.ui.view">
+		<field name="name">einvoice.event.tree</field>
+		<field name="model">einvoice.event</field>
+		<field name="arch" type="xml">
+			<list string="Event" create="false">
+				<field name="name"  />
+				<field name="event"  />
+				<field name="send_date" />
+				<field name="response_msj" />
+				<field name="track_id"  />
+				<field name="cufe"  />
+			</list>
+		</field>
+	</record>
+
+	<record id="action_einvoice_event" model="ir.actions.act_window">
+		<field name="name">Event</field>
+		<field name="res_model">einvoice.event</field>
+		<field name="view_mode">list,form</field>
+	</record>
+	
+	<menuitem
+		id="hr_menu_einvoice_event"
+		name="Event"
+		action="action_einvoice_event"
+		parent="account.menu_finance_receivables"
+		sequence="121"
+		groups="account.group_account_user"/>		
+</odoo>

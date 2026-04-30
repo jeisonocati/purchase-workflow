@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <template id="report_invoice_document_einvoice" inherit_id="account.report_invoice_document">
+            <xpath expr="//div[@id='qrcode']" position="after">
+                <t t-if="o.einvoice_document and o.move_type in ('out_invoice', 'out_refund')">
+                    <div id="einvoice" class="row last-page">
+                        <div class="col-4" style="border-right: 1px solid; text-align: center;">
+                            <img t-att-src="'data:image/png;base64,%s' % to_text(o.einvoice_document.QR_code)" style="max-height: 200px; max-width: 100%; width:auto"/>
+                        </div>
+                        <div class="col-7" style="font-size: 80%;">
+                            <h5><strong>Graphic representation of the electronic document</strong></h5>
+                            <p id="company_header">
+                                <span t-field="o.company_id.einvoice_header"/>
+                            </p>
+                            <p id="fiscal_position" class="m-0">
+                                <strong t-field="o.fiscal_position_id.name"/>
+                            </p>
+                            <p id="resolution">
+                                <t t-if="o.journal_id.sequence_id.dian_resolution_ids">
+                                    <t t-set="sequence" t-value="False"/>
+                                    <t t-foreach="o.journal_id.sequence_id.dian_resolution_ids" t-as="res">
+                                        <t t-if="res.active_resolution">
+                                            <t t-set="sequence" t-value="res"/>
+                                        </t>
+                                    </t>
+                                    <t t-if="sequence">
+                                        Electronic billing numbering authorization
+                                        <span><t t-esc="sequence.resolution_number"/> </span>
+                                        <span>from <t t-esc="sequence.date_from" t-options="{&quot;widget&quot;: &quot;date&quot;}"/> to <t t-esc="sequence.date_to" t-options="{&quot;widget&quot;: &quot;date&quot;}"/>.</span>
+                                        <span>Numbers from <t t-esc="sequence.from_range"/> to <t t-esc="sequence.to_range"/> </span>
+                                        <span><t t-if="sequence.resolution_prefix"> with prefix <t t-esc="sequence.resolution_prefix"/></t>.</span>
+                                    </t>
+                                </t>
+                            </p>
+                            <p id="company_footer">
+                                <span t-field="o.company_id.einvoice_footer"/>
+                            </p>
+                        </div>
+                        <div class="col-1">
+                            <span></span>
+                        </div>
+                    </div>
+                    <div id="cufe" class="row last-page">
+                        <div class="col-12" style="font-size: 80%;">
+                            <span>Cufe: <span t-field="o.einvoice_document.code_cufe"/></span>
+                        </div>
+                    </div>
+                </t>
+            </xpath>
+            <xpath expr="//t[@t-call='account.document_tax_totals']" position="after">
+                <t t-if="o.company_currency_id != o.currency_id">
+                    <tr class="o_total">
+                        <td><strong>Total in company currency</strong></td>
+                        <td class="text-end">
+                            <span class="text-nowrap" t-field="o.amount_total_signed"/>
+                        </td>
+                    </tr>
+                </t>
+            </xpath>
+        </template>
+
+    </data>
+</odoo>

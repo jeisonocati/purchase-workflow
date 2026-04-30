@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<menuitem
+		id="account_menu_einvoice"
+		name="eInvoice"
+		parent="account.menu_finance_configuration"
+		sequence="10"
+		groups="account.group_account_user"/>
+
+	<menuitem
+		id="account_menu_ds_parent"
+		name="Documento Soporte"
+		parent="account.menu_finance_configuration"
+		sequence="11"
+		groups="account.group_account_user"/>
+</odoo>

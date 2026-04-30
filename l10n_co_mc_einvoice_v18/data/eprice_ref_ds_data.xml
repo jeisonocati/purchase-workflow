@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="eprice_ref_ds_1" model="eprice.ref.ds">
+            <field name="code">01</field>
+            <field name="name">Valor comercial</field>
+        </record>
+    </data>
+</odoo>

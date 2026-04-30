@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="wizard_generate_event_view_form" model="ir.ui.view">
+        <field name="name">wizard.generate.event.view.form</field>
+        <field name="model">wizard.generate.event</field>
+        <field name="type">form</field>
+        <field name="arch" type="xml">
+            <form string="">
+                <sheet>
+                    <group >
+                    </group>
+                    <group >
+                    </group>
+                </sheet>
+                <footer>
+                    <button name="action_event_move" string="Generar Evento" type="object" class="oe_highlight"/>
+                    <button string="Cancel" special="cancel" class="oe_link"/>                    
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="wizard_generate_event_done_view_form" model="ir.ui.view">
+        <field name="name">wizard.generate.event.done.view.form</field>
+        <field name="model">wizard.generate.event</field>
+        <field name="type">form</field>
+        <field name="arch" type="xml">
+            <form string="">
+                <sheet>
+                    <group >
+                    </group>
+                    <group >
+                    </group>
+                </sheet>
+                <footer>
+                    <button name="get_generate_event_done" string="Aceptar Factura" type="object" class="oe_highlight"/>
+                    <button string="Cancel" special="cancel" class="oe_link"/>                    
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="wizard_generate_event_reject_view_form" model="ir.ui.view">
+        <field name="name">wizard.generate.event.reject.view.form</field>
+        <field name="model">wizard.generate.event</field>
+        <field name="type">form</field>
+        <field name="arch" type="xml">
+            <form string="">
+                <sheet>
+                    <group >
+                    </group>
+                    <group >
+                    </group>
+                </sheet>
+                <footer>
+                    <button name="get_generate_event_reject" string="Rechazar Factura" type="object" class="oe_highlight"/>
+                    <button string="Cancel" special="cancel" class="oe_link"/>                    
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_generate_event_wizard" model="ir.actions.act_window">
+        <field name="name">Generar Event</field>
+        <field name="res_model">wizard.generate.event</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="view_id" ref="wizard_generate_event_view_form"/>
+        <field name="binding_model_id" ref="account.model_account_move" />
+    </record>
+
+    <record id="action_generate_event_done_wizard" model="ir.actions.act_window">
+        <field name="name">Aceptar la Factura</field>
+        <field name="res_model">wizard.generate.event</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="view_id" ref="wizard_generate_event_done_view_form"/>
+        <field name="binding_model_id" ref="account.model_account_move" />
+    </record>
+
+    <record id="action_generate_event_reject_wizard" model="ir.actions.act_window">
+        <field name="name">Rechazar la Factura</field>
+        <field name="res_model">wizard.generate.event</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="view_id" ref="wizard_generate_event_reject_view_form"/>
+        <field name="binding_model_id" ref="account.model_account_move" />
+    </record>
+
+</odoo>

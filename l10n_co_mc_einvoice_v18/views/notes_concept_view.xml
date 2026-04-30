@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<record id="notes_concept_view_form" model="ir.ui.view">
+		<field name="name">notes.concept.form</field>
+		<field name="model">notes.concept</field>
+		<field name="arch" type="xml">
+			<form string="Notes Concepts">
+				<sheet>
+					<group>
+						<group>
+							<field name="name" />
+							<field name="code" />
+						</group>
+						<group>
+							<field name="type" />
+						</group>
+					</group>
+				</sheet>
+			</form>
+		</field>
+	</record>
+
+	<record id="notes_concept_view_tree" model="ir.ui.view">
+		<field name="name">notes.concept.tree</field>
+		<field name="model">notes.concept</field>
+		<field name="arch" type="xml">
+			<list string="Notes Concepts" >
+				<field name="code"/>
+				<field name="name"/>
+				<field name="type"/>
+			</list>
+		</field>
+	</record>
+
+	<record id="action_notes_concept" model="ir.actions.act_window">
+		<field name="name">Notes Concepts</field>
+		<field name="res_model">notes.concept</field>
+		<field name="view_mode">list,form</field>
+	</record>	
+
+	<menuitem
+		id="hr_menu_notes_concept"
+		name="Notes Concepts"
+		action="action_notes_concept"
+		parent="l10n_co_mc_einvoice_v18.account_menu_einvoice_management"
+		sequence="10"
+		groups="account.group_account_user"/>          
+</odoo>

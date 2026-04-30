@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+	<record id="product_uom_form_view_fe" model="ir.ui.view">
+		<field name="name">product.uom_form.view.fe</field>
+		<field name="model">uom.uom</field>
+		<field name="inherit_id" ref="uom.product_uom_form_view"/>
+		<field name="arch" type="xml">
+			<xpath expr="//field[@name='uom_type']" position="after">
+				<field name="code_fe" />
+			</xpath>
+		</field>
+	</record>
+</odoo>

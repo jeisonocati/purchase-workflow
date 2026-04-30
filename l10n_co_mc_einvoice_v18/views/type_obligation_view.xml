@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<record id="type_obligation_view_form" model="ir.ui.view">
+		<field name="name">type.obligation.form</field>
+		<field name="model">type.obligation</field>
+		<field name="arch" type="xml">
+			<form string="Types of Obligation">
+				<sheet>
+					<group>
+						<group>
+							<field name="code" />
+						</group>
+						<group>
+							<field name="description" />
+						</group>
+					</group>
+				</sheet>
+			</form>
+		</field>
+	</record>
+
+	<record id="type_obligation_view_tree" model="ir.ui.view">
+		<field name="name">type.obligation.tree</field>
+		<field name="model">type.obligation</field>
+		<field name="arch" type="xml">
+			<list string="Types of Obligation" >
+				<field name="code"/>
+				<field name="description"/>
+			</list>
+		</field>
+	</record>
+
+	<record id="action_type_obligation" model="ir.actions.act_window">
+		<field name="name">Types of Obligation</field>
+		<field name="res_model">type.obligation</field>
+		<field name="view_mode">list,form</field>
+	</record>	
+
+	<menuitem
+		id="hr_menu_type_obligation"
+		name="Types of Obligation"
+		action="action_type_obligation"
+		parent="l10n_co_mc_einvoice_v18.account_menu_einvoice_management"
+		sequence="10"
+		groups="account.group_account_user"/>          
+</odoo>

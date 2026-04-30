@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="type_operation10" model="type.operation">
+            <field name="code">10</field>
+            <field name="name">Estandar</field>
+        </record>
+        <record id="type_operation0" model="type.operation">
+            <field name="code">09</field>
+            <field name="name">AIU</field>
+        </record>
+        <record id="type_operation11" model="type.operation">
+            <field name="code">11</field>
+            <field name="name">Mandatos</field>
+        </record>
+        <record id="type_operation12" model="type.operation">
+            <field name="code">12</field>
+            <field name="name">Transporte</field>
+        </record>
+        <record id="type_operation13" model="type.operation">
+            <field name="code">13</field>
+            <field name="name">Cambiario</field>
+        </record>
+        <record id="type_operation14" model="type.operation">
+            <field name="code">14</field>
+            <field name="name">Notarios</field>
+        </record>
+        <record id="type_operation15" model="type.operation">
+            <field name="code">15</field>
+            <field name="name">Compra Divisas</field>
+        </record>
+        <record id="type_operation16" model="type.operation">
+            <field name="code">16</field>
+            <field name="name">Venta Divisas</field>
+        </record>
+    </data>
+</odoo>

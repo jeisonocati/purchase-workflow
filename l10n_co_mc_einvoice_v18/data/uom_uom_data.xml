@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">  
+        <record id="uom.product_uom_unit" model="uom.uom">
+            <field name="code_fe">NIU</field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+
+    <record id="view_move_form_fe" model="ir.ui.view">
+        <field name="name">view.move.form.fe</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form/div[1]" position="after">
+                <div invisible="not einvoice_journal">
+                    <div groups="account.group_account_invoice"
+                        class="alert alert-danger" role="alert" style="margin-bottom:0px;"
+                        invisible="state_dian_document not in ('error',)">
+                        Factura electrónica con
+                        <bold>
+                            <a class="alert-link" href="#outstanding" role="button">ERROR</a>
+                        </bold>
+                        ante la DIAN, por favor corrija y envie de nuevo
+                    </div>
+                    <div groups="account.group_account_invoice"
+                         class="alert alert-danger" role="alert" style="margin-bottom:0px;"
+                         invisible="move_type not in ('invoice',)">
+                        Factura electrónica con
+                        <bold>
+                            <a class="alert-link" href="#outstanding" role="button">ERROR</a>
+                        </bold>
+                        ante la DIAN, por favor corrija y envie de nuevo
+                    </div>
+                    <div class="alert alert-warning" role="alert" style="margin-bottom:0px;"
+                         invisible="(move_type not in ('in_invoice', 'in_refund') or einvice_form_type_id == '1') and state_event in ('registered', 'na')">
+                        <span class="o_stat_text">
+                            <b>Verificar eventos: </b>
+                            Debe generar el Evento de Recepción de la Factura a Crédito
+                        </span>
+                    </div>
+                </div>
+            </xpath>
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button name="send_get_status_event"
+                        class="oe_stat_button" type="object" icon="fa-search"
+                        invisible="move_type != 'out_invoice' or not einvoice_journal">
+                    <div class="o_field_widget o_stat_info">
+                        <span class="o_stat_text">Consultar</span>
+                        <span class="o_stat_text">Evento</span>
+                    </div>
+                </button>
+                <button name="action_einvioce_dowload_code_event"
+                        class="oe_stat_button" type="object" icon="fa-save"
+                        invisible="move_type != 'out_invoice' or not einvoice_journal or code_event == '0'">
+                    <div class="o_field_widget o_stat_info">
+                        <span class="o_stat_text">Descargar</span>
+                        <span class="o_stat_text">XML</span>
+                    </div>
+                </button>
+                <button name="action_view_einvoice_document"
+                        class="oe_stat_button" type="object" icon="fa-tasks"
+                        invisible="not einvoice_document">
+                    <div class="o_field_widget o_stat_info">
+                        <span class="o_stat_text">DIAN</span>
+                        <span class="o_stat_text">Document</span>
+                    </div>
+                </button>
+            </xpath>
+            <xpath expr="//label[@for='partner_id']" position="after">
+                <label for="partner_id" string="Partner" style="font-weight:bold;"
+                       invisible="move_type != 'entry'"/>
+            </xpath>
+            <xpath expr="//widget[@name='web_ribbon']" position="after">
+                <widget name="web_ribbon" title="Aceptado" invisible="state_event != 'accepted'" icon="fa-usd"/>
+                <widget name="web_ribbon" title="Acuse de Recibo" invisible="state_event != 'received'" />
+                <widget name="web_ribbon" title="Recibo del bien" invisible="state_event != 'reception'" />
+                <widget name="web_ribbon" title="Rechazada" invisible="state_event != 'refused'" />
+            </xpath>
+            <xpath expr="//field[@name='partner_id']" position="attributes">
+                <attribute name="invisible">False</attribute>
+            </xpath>
+            <xpath expr="//field[@name='ref']" position="after">
+                <field name="state_event" force_save="1" readonly="1" 
+                        widget="label_selection" 
+                        options="{'classes': {'received': 'default', 
+                                                'registered': 'default',                
+                                                    'refused': 'danger', 
+                                                        'reception': 'warning',
+                                                            'accepted': 'success'}}"
+                        invisible="move_type not in ('in_invoice', 'in_refund')"/>
+            </xpath>
+
+            <xpath expr="//field[@name='partner_id']" position="after">
+                <field name="einvoice_journal" invisible="1" />
+            </xpath>
+            <xpath expr="//group[@id='header_right_group']/div[@name='journal_div']" position="after">
+                <div class="d-flex" col="2">
+                    <p class="text-muted" style="margin: 0px; padding: 0px;"
+                       invisible="not is_different_currency">
+                        <span>Use to compute values with the new currency rate.</span>
+                    </p>
+                </div>
+                <br/>
+                <div class="d-flex" col="2">
+                    <p class="text-muted" style="margin: 0px; padding: 0px;"
+                       invisible="not is_different_currency">
+                        <span>No to use in currency change option.</span>
+                    </p>
+                </div>
+                <br/>
+                <label for="invoice_rate" groups="base.group_multi_currency" invisible="not is_different_currency"/>
+                <div name="invoice_rate_div" class="d-flex" invisible="not is_different_currency">
+                    <field name="is_different_currency" invisible="1" force_save="1"/>
+                    <field name="invoice_rate" groups="base.group_multi_currency" readonly="state != 'draft'"/>
+                </div>
+            </xpath>
+            <xpath expr="//page[@name='other_info']" position="after">
+                <page name="einvoice" string="eInvoice" invisible="not einvoice_journal">
+                    <group name="einvoice_buttons" col="2"
+                            invisible="state_dian_document not in ('send', 'no_send', 'draft', 'error')">
+                        <button string="Do and Send Document" name="action_einvoice_generate_move"
+                                type="object" class="oe_highlight"
+                                invisible="state_dian_document not in ('no_send', 'draft', 'error')"/>
+                        <button string="Validar" name="get_status_validation"
+                                type="object" class="oe_highlight"
+                                invisible="state_dian_document not in ('send',)" />
+                    </group>
+                    <group string="eInvoice" name="einvoice" priority="2">
+                        <group name="einvoice_dian_info">
+                            <field name="einvoice_document" invisible="1"/>
+                            <field name="is_move_sent"
+                                   invisible="move_type in ('in_invoice', 'in_refund')"/>
+                            <field name="state_dian_document"
+                                   readonly="state != 'draft'"/>
+                            <field name="code_event"/>
+                            <field name="dian_receipt"
+                                   readonly="state != 'draft'"/>
+                            <field name="event" force_save="1" readonly="1"
+                                   invisible="move_type in ('out_invoice', 'out_refund')"/>
+                            <field name="type_document_id" force_save="1" readonly="1"
+                                   invisible="move_type in ('in_invoice', 'in_refund')"/>
+                            <field name="method_send" force_save="1" readonly="1"
+                                   invisible="move_type != 'out_invoice'"/>
+                            <field name="einvice_form_type_id" invisible="0"/>
+                            <!-- <field name="state_event" force_save="1" readonly="1" widget="badge"
+                                   decoration-success="state == 'accepted' or state == 'tacitlyaccepted'"
+                                   decoration-info="state == 'received'"
+                                   decoration-danger="state == 'registered'"
+                                   decoration-warning="state == 'reception'"
+                                   decoration-muted="state == 'refused'"
+                                   invisible="move_type not in ('in_invoice', 'in_refund')"/> -->
+                        </group>
+                        <group name="einvoice_other_info">
+                            <field name="note_concept"
+                                   readonly="state != 'draft'" invisible="move_type not in ('out_refund',)"/>
+                            <field name="invoice_orig_id" force_save="1" readonly="1"
+                                   invisible="move_type not in ('out_refund', 'in_refund')"/>
+                            <field name="einvice_payment_id"
+                                   readonly="state != 'draft'" invisible="move_type not in ('out_invoice',)" required="einvoice_journal and move_type in ('out_invoice', 'out_refund')"/>
+                            <field name="einvice_form_payment_id"
+                                   readonly="state != 'draft'" invisible="move_type not in ('out_invoice',)"/>
+                            <field name="type_operation"
+                                   readonly="state != 'draft'" invisible="move_type not in ('out_invoice',)" required="einvoice_journal and move_type in ('out_invoice', 'out_refund')"/>
+                        </group>
+                    </group>
+                    <group name="einvoice_dian_links" col="2">
+                        <label for="code_cufe" class="oe_inline"
+                               readonly="move_type in ('out_invoice', 'out_refund')"/>
+                        <div name="code_cufe_div">
+                            <field name="code_cufe" class="oe_inline"
+                                    readonly="move_type in ('out_invoice', 'out_refund')"/>
+                            <field name="cufe_no_format" class="oe_inline"
+                                    readonly="move_type in ('out_invoice', 'out_refund')"/>
+                            <button name="get_status_cufe" string="Consultar" type="object"
+                                    icon="fa-table"
+                                    invisible="move_type not in ('in_invoice', 'in_refund')"/>
+                        </div>
+                        <label for="url_dian_invoice" class="oe_inline"
+                               invisible="move_type not in ('out_invoice', 'out_refund')"/>
+                        <div name="url_dian_invoice_div" class="oe_inline"
+                            invisible="move_type not in ('out_invoice', 'out_refund')">
+                            <field name="url_dian_invoice" string='URL' class="oe_inline"
+                                readonly="1" widget="url"/>
+                        </div>
+                            <label for="url_dian_bill"
+                                   invisible="move_type not in ('in_invoice', 'in_refund')"/>
+                        <div name="url_dian_invoice_div" class="oe_inline"
+                            invisible="move_type not in ('in_invoice', 'in_refund')">
+                            <field name="url_dian_bill" string='URL' class="oe_inline"
+                                readonly="1" widget="url"/>
+                        </div>
+                    </group>
+                    <group string="Event list" name="event_list" priority="3" colspan="2"
+                           invisible="move_type not in ('in_invoice', 'in_refund')">
+                        <field name="events_list" mode="kanban" nolabel="1"
+                               context="{'default_account_move_id': id,
+                                         'default_cufe': code_cufe,
+                                         'default_event': event,
+                                         'default_state_event': state_event}">
+                            <kanban create="true">
+                                <field name="event"/>
+                                <field name="send_date"/>
+                                <field name="state"/>
+                                <field name="color"/>
+                                <templates>
+                                    <t t-name="kanban-box">
+                                        <div t-attf-class="#{kanban_color(record.color.raw_value)} oe_kanban_global_click">
+                                            <div class="oe_kanban_details">
+                                                <ul>
+                                                    <li>
+                                                        <field name="event" />
+                                                    </li>
+                                                    <li>
+                                                        <field name="send_date" />
+                                                    </li>
+                                                    <li>
+                                                        <field name="state" />
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </t>
+                                </templates>
+                            </kanban>
+                        </field>
+                        <group>
+                            <button string="Generate event" name="get_generate_event" type="object" class="oe_highlight" invisible="state_event not in ('registered', 'received')" />
+                        </group>
+                        <group>
+                            <button string="Generate Aceptación" name="get_generate_event_done" type="object" class="oe_highlight" invisible="state_event not in ('reception',)" />
+                            <button string="Generate Rechazo" name="get_generate_event_reject" type="object" class="oe_highlight" invisible="state_event not in ('reception',)" />
+                        </group>
+                    </group>
+                    <group name="messages_error" string="Messages error">
+                        <field name="bug_ids" widget="one2many_list" readonly="1" nolabel="1" col="2"
+                               invisible="move_type not in ('out_refund', 'out_invoice')">
+                            <list>
+                                <field name="description"/>
+                                <field name="code"/>
+                            </list>
+                        </field>
+                    </group>
+                </page>
+                <page name="docsp" string="Doc Sop" invisible="document_type != 'ds'">
+                    <group name="buttons" col="3">
+                        <group>
+                            <button string="Do and Send Document Sop" name="action_ds_generate_move" type="object" class="oe_highlight" invisible="state_doc_sop not in ('no_send', 'draft', 'error')" />
+                        </group>
+                        <group>
+                            <button string="XML Download DS" type="object" name="get_xml_ds_file" icon="fa-download" class="btn btn-primary" invisible="state_doc_sop not in ('send', 'done', 'error', 'no_send')" />
+                        </group>
+                        <group>
+                            <button string="Validar" name="get_status_validation_ds" type="object" invisible="state_doc_sop not in ('send',)" class="oe_highlight" />
+                        </group>
+                    </group>
+                    <group name="docsp" priority="2">
+                        <group>
+                            <field name="ds_name" readonly="state_doc_sop != 'draft'"/>
+                            <field name="user_ds_id" readonly="state_doc_sop != 'draft'"/>
+                            <field name="state_doc_sop" readonly="state_doc_sop != 'draft'" widget="badge"/>
+                            <field name="einvice_payment_id" readonly="state_doc_sop != 'draft'"/>
+                            <field name="einvice_form_payment_id" readonly="state_doc_sop != 'draft'"/>
+                            <field name="type_operation_ds" readonly="state_doc_sop != 'draft'"/>
+                            <field name="ds_date" force_save="1" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="form_send_ds_id" readonly="state_doc_sop not in ('draft', 'error')"/>
+                            <field name="type_document_id" force_save="1" readonly="1"/>
+                            <field name="document_type" force_save="1" readonly="1"/>
+                            <field name="code_cuds" force_save="1" readonly="1" />
+                            <field name="url_dian_ds" force_save="1" readonly="1"  widget="url"/>
+                            <field name="dian_receipt_ds" force_save="1" readonly="1"/>
+                        </group>
+                    </group>
+                    <field name="bug_ds_ids" widget="one2many_list" readonly="1">
+                        <list editable="bottom">
+                            <field name="description"/>
+                            <field name="code"/>
+                        </list>
+                    </field>
+                    <!-- <field name="xml_ds_document"/> -->
+                </page>
+                <page name="taxes" string="Taxes" invisible="move_type in ('entry', 'in_invoice', 'in_refund')">
+                    <field name="texes_list" widget="section_and_note_one2many" force_save="1" readonly="1">
+                        <list editable="bottom" string="Taxes" default_order="line_id desc, tax_id desc">
+                            <field name="line_id"/>
+                            <field name="tax_id"/>
+                            <field name="percent"/>
+                            <field name="base"/>
+                            <field name="amount" sum="Total"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_invoice_tree_fe" model="ir.ui.view">
+        <field name="name">account.move.tree.fe</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_invoice_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='status_in_payment']" position="after">
+                <field name="state_dian_document" optional="show" widget="badge" invisible="context.get('default_move_type') not in ('out_invoice', 'out_refund','out_receipt')" decoration-success="state_dian_document == 'done'" decoration-danger="state_dian_document == 'error'" decoration-warning="state_dian_document in ('no_send', 'send')" decoration-info="state == 'draft'" />
+                <field name="is_move_sent" />
+                <field name="state_event" optional="show" widget="badge" decoration-success="state_dian_document == 'reception'" decoration-danger="state_dian_document == 'error'" decoration-warning="state_dian_document in ('received', 'accepted')" decoration-info="state == 'registered'" invisible="move_type not in ('in_invoice',)" />
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

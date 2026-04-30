@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="notes_concepto_type_20" model="notes.concept.type">
+            <field name="code">20</field>
+            <field name="name">Nota Crédito que referencia una factura electrónica.</field>
+            <field name="type">out_refund</field>
+        </record>
+        <record id="notes_concepto_type_22" model="notes.concept.type">
+            <field name="code">22</field>
+            <field name="name">Nota Crédito sin referencia a facturas.</field>
+            <field name="type">out_refund</field>
+        </record>
+        <record id="notes_concepto_type_30" model="notes.concept.type">
+            <field name="code">30</field>
+            <field name="name">Nota Débito que referencia una factura electrónica.</field>
+            <field name="type">out_debit</field>
+        </record>
+        <record id="notes_concepto_type_32" model="notes.concept.type">
+            <field name="code">32</field>
+            <field name="name">Nota Débito sin referencia a facturas.</field>
+            <field name="type">out_debit</field>
+        </record>
+    </data>
+</odoo>

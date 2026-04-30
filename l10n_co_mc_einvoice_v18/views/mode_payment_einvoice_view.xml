@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<record id="mode_payment_einvoice_view_form" model="ir.ui.view">
+		<field name="name">mode.payment.einvoice.form</field>
+		<field name="model">mode.payment.einvoice</field>
+		<field name="arch" type="xml">
+			<form string="Mode Payment EInvoice">
+				<sheet>
+					<group>
+						<group>
+							<field name="code" />
+							<field name="name" />
+						</group>
+						<group>
+							<field name="active" />
+						</group>
+					</group>
+				</sheet>
+			</form>
+		</field>
+	</record>
+
+	<record id="mode_payment_einvoice_view_tree" model="ir.ui.view">
+		<field name="name">mode.payment.einvoice.tree</field>
+		<field name="model">mode.payment.einvoice</field>
+		<field name="arch" type="xml">
+			<list string="Mode Payment EInvoice" >
+				<field name="code"/>
+				<field name="name"/>
+				<field name="active"/>
+			</list>
+		</field>
+	</record>
+
+	<record id="action_mode_payment_einvoice" model="ir.actions.act_window">
+		<field name="name">Mode Payment EInvoice</field>
+		<field name="res_model">mode.payment.einvoice</field>
+		<field name="view_mode">list,form</field>
+	</record>
+
+	<menuitem
+		id="hr_menu_mode_payment_einvoice"
+		name="Mode Payment EInvoice"
+		action="action_mode_payment_einvoice"
+		parent="l10n_co_mc_einvoice_v18.account_menu_einvoice_management"
+		sequence="10"
+		groups="account.group_account_user"/>
+
+</odoo>

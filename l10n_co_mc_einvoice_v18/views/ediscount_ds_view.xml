@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<record id="ediscount_ds_view_form" model="ir.ui.view">
+		<field name="name">ediscount.ds.form</field>
+		<field name="model">ediscount.ds</field>
+		<field name="arch" type="xml">
+			<form string="Códigos de descuento">
+				<sheet>
+					<group>
+						<group>
+							<field name="name" />
+						</group>
+						<group>
+							<field name="code" />
+						</group>
+					</group>
+				</sheet>
+			</form>
+		</field>
+	</record>
+
+	<record id="ediscount_ds_view_tree" model="ir.ui.view">
+		<field name="name">ediscount.ds.tree</field>
+		<field name="model">ediscount.ds</field>
+		<field name="arch" type="xml">
+			<list string="Códigos de descuento" >
+				<field name="code"/>
+				<field name="name"/>
+			</list>
+		</field>
+	</record>
+
+	<record id="action_ediscount_ds" model="ir.actions.act_window">
+		<field name="name">Códigos de descuento</field>
+		<field name="res_model">ediscount.ds</field>
+		<field name="view_mode">list,form</field>
+	</record>	
+
+	<menuitem
+		id="hr_menu_ediscount_ds"
+		name="Códigos de descuento"
+		action="action_ediscount_ds"
+		parent="l10n_co_mc_einvoice_v18.account_menu_ds_parent"
+		sequence="3"
+		groups="account.group_account_user"/>          
+</odoo>
