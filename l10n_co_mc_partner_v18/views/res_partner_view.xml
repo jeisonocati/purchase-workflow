@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record model="ir.ui.view" id="view_partner_form_employee">
+        <field name="name">res.partner.form.employee</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='city']" position="after">
+                <field name="city_id" options="{'no_open': True, 'no_create': True}" required="1" />
+                /
+            </xpath>
+            <xpath expr="//field[@name='industry_id']" position="after">
+                <field name="employee" force_save="1" readonly="1" />
+            </xpath>
+            <xpath expr="//field[@name='state_id']" position="attributes">
+                <attribute name="force_save">True</attribute>
+                <attribute name="readonly">True</attribute>
+            </xpath>
+            <xpath expr="//field[@name='country_id']" position="attributes">
+                <attribute name="force_save">True</attribute>
+                <attribute name="readonly">True</attribute>
+            </xpath>
+            <xpath expr="//field[@name='city']" position="attributes">
+                <attribute name="invisible">True</attribute>
+            </xpath>
+
+            <field name="vat" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </field>
+            <xpath expr="//field[@name='vat']" position="after">
+                <label for="l10n_latam_identification_type_id" string="Identification Number"/>
+                <div name="id_colombian">
+                    <field name="l10n_latam_identification_type_id" options="{'no_open': True, 'no_create': True}" placeholder="Type" readonly="parent_id" class="oe_inline" domain="country_id and ['|', ('country_id', '=', False), ('country_id', '=', country_id)] or []" required="True"/>
+                    <span class="oe_read_only"> - </span>
+                    <field name="vat" placeholder="Number" class="oe_inline" readonly="parent_id"/>
+                    <span> DV </span>
+                    <field name="dv_code" class="oe_inline" readonly="1"/>
+                </div>
+                <field name="identification_city_id"/>
+                <field name="vat_format" force_save="1" readonly="1" />
+                <field name="vat_niff" force_save="1" readonly="1" />
+            </xpath>
+
+            <xpath expr="//form/sheet/group/group/span[1]" position="before">
+                <field name="business_name" invisible="company_type == 'person'" required="company_type == 'company'"/>
+                <field name="type_company" required="1"/>
+                <field name="first_name" invisible="company_type == 'company'" required="company_type == 'person'"/>
+                <field name="second_name" invisible="company_type == 'company'" />
+                <field name="surname" invisible="company_type == 'company'" required="company_type == 'person'" />
+                <field name="second_surname" invisible="company_type == 'company'" />
+            </xpath>
+            <xpath expr="//field[@name='name']" position="attributes">
+                <attribute name="readonly">company_type == 'person'</attribute>
+            </xpath>
+            <xpath expr="//field[@name='name']" position="attributes">
+                <attribute name="force_save">True</attribute>
+            </xpath>
+            <xpath expr="//group[@name='misc']" position="after">
+                <group string="CIIU's" name="ciiu" >
+                    <field name="ciiu_id" domain="[('id', 'in', ciiu_ids)]"/>
+                    <field name="ciiu_ids" nolabel="1" colspan="2" domain="[('type', '=', 'other')]" widget="one2many_list">
+                        <list editable="bottom">
+                            <field name="code"/>
+                            <field name="description"/>
+                        </list>
+                    </field>
+                </group>
+            </xpath>
+            <xpath expr="//field[@name='street']" position="attributes">
+                <attribute name="readonly">True</attribute>
+            </xpath>
+            <xpath expr="//field[@name='street2']" position="after">
+                <div>
+                    <field name="street_dian" readonly="1"/>
+                    <button string="Add address" icon="fa-pencil-square-o" class="btn btn-link pt-0"
+                            type="action" name="%(action_generate_address_wizard)d"
+                            context="{'default_partner_id': id}"/>
+                </div>
+            </xpath>
+            <xpath expr="//field[@name='phone']" position="attributes">
+                <attribute name="required">True</attribute>
+            </xpath>
+            <xpath expr="//field[@name='email']" position="attributes">
+                <attribute name="required">True</attribute>
+            </xpath>
+            <xpath expr="//field[@name='property_account_position_id']" position="attributes">
+                <attribute name="required">True</attribute>
+            </xpath>
+        </field>
+    </record>
+
+    <record model="ir.ui.view" id="view_partner_property_form_bank">
+        <field name="name">res_partner.property.form</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="account.view_partner_property_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='bank_ids']" position="attributes">
+                <attribute name="colspan">2</attribute>
+            </xpath>
+            <xpath expr="//field[@name='bank_ids']" position="before">
+                <label for="bank_id"/>
+                <div>
+                    <field name="bank_id" options="{'no_open': True, 'no_create': True}" domain="[('partner_id', '=', id)]"/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+    <record model="ir.ui.view" id="l10n_latam_base.view_partner_latam_form">
+        <field name="active">False</field>
+    </record>
+
+    <record id="res_partner_search_inherit" model="ir.ui.view">
+        <field name="name">res.partner.search.inherit</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_res_partner_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="replace">
+                <field name="name" filter_domain="['|', '|',  '|', ('display_name', 'ilike', self), ('vat', 'ilike', self), ('ref', '=', self), ('email', 'ilike', self)]"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="res_partner_tree_inherit" model="ir.ui.view">
+        <field name="name">res.partner.tree.inherit</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='phone']" position="before">
+                <field name="l10n_latam_identification_type_id" optional="show"/>
+                <field name="vat_format" optional="show"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="res_partner_kanban_inherit" model="ir.ui.view">
+        <field name="name">res.partner.kanban.inherit</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.res_partner_kanban_view"/>
+        <field name="arch" type="xml">
+            <field name="active" position="after">
+                <field name="vat_format"/>
+                <field name="l10n_latam_identification_type_id"/>
+                <field name="city_id"/>
+                <field name="state_id"/>
+            </field>
+            <xpath expr="//field[@name='display_name']" position="after">
+                <t t-if="record.l10n_latam_identification_type_id.raw_value" class="o_text_overflow">
+                    <field name="l10n_latam_identification_type_id"/>:
+                </t>
+                <t t-if="record.vat_format.raw_value" class="o_text_overflow">
+                    <field name="vat_format"/>
+                </t>
+            </xpath>
+            <xpath expr="//div[@t-if='record.city.raw_value or record.country_id.raw_value']" position="replace">
+                <div t-if="record.city_id.raw_value or record.state_id.raw_value">
+                    <t t-if="record.city_id.raw_value"><field name="city_id"/></t>
+                    <t t-if="record.state_id.raw_value"><t t-if="record.city_id.raw_value"> / </t><field name="state_id"/></t>
+                </div>
+                <div t-if="record.country_id.raw_value">
+                    <field name="country_id"/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record model="ir.actions.server" id="action_get_address_wizard">
+        <field name="name">Update Address</field>
+        <field name="model_id" ref="l10n_co_mc_partner_v18.model_generate_address"/>
+        <field name="state">code</field>
+        <field name="code">
+            action = model.button_option()
+        </field>
+    </record>
+
+     <record id="generate_address_wizard" model="ir.ui.view">
+        <field name="name">Generate Address in DIAN format</field>
+        <field name="model">generate.address</field>
+        <field name="arch" type="xml">
+            <form string="Generate address in DIAN format">
+                <group name="main_info">
+                    <group>
+                        <field name="partner_id" readonly="1"/>
+                        <field name="address_dian" force_save="1" readonly="1"/>
+                    </group>
+                    <group>
+                        <field name="address_old" readonly="1"/>
+                        <field name="address_name" force_save="1" readonly="1"/>
+                    </group>
+                </group>
+                <group name="select_address" string="Select address">
+                    <group>
+                        <field name="main_id"/>
+                        <field name="main_number" placeholder="Street number or name"/>
+                        <field name="address_number" placeholder="E.g. 10 - 06"/>
+                    </group>
+                    <group>
+                        <field name="first_id" placeholder="First complement"/>
+                        <field name="first_number" placeholder="First number"/>
+                        <field name="second_id" placeholder="Second complement"/>
+                        <field name="second_number" placeholder="Second number"/>
+                    </group>
+                </group>
+                <footer>
+                        <button
+                            name="save_address"
+                            string="Save Address"
+                            type="object"
+                            class="oe_highlight" />
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_generate_address_wizard" model="ir.actions.act_window">
+        <field name="name">Generate Address in DIAN format</field>
+        <field name="res_model">generate.address</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="generate_address_wizard"/>
+        <field name="target">new</field>
+    </record>
+
+</odoo>

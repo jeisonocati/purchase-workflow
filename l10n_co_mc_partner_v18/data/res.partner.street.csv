@@ -1,0 +1,112 @@
+id,sequence,code,name,street_type
+l10n_co_mc_partner_v18.ac,1,AC,Avenida calle,main
+l10n_co_mc_partner_v18.ad,2,AD,Administración,second
+l10n_co_mc_partner_v18.adl,3,ADL,Adelante,second
+l10n_co_mc_partner_v18.aer,4,AER,Aeropuerto,first
+l10n_co_mc_partner_v18.ag,5,AG,Agencia,first
+l10n_co_mc_partner_v18.agp,6,AGP,Agrupación,second
+l10n_co_mc_partner_v18.ak,7,AK,Avenida carrera,main
+l10n_co_mc_partner_v18.al,8,AL,Altillo,second
+l10n_co_mc_partner_v18.ald,9,ALD,Al lado,second
+l10n_co_mc_partner_v18.alm,10,ALM,Almacén,first
+l10n_co_mc_partner_v18.ap,11,AP,Apartamento,first
+l10n_co_mc_partner_v18.aptdo,12,APTDO,Apartado,second
+l10n_co_mc_partner_v18.atr,13,ATR,Atrás,second
+l10n_co_mc_partner_v18.aut,14,AUT,Autopista,main
+l10n_co_mc_partner_v18.av,15,AV,Avenida,main
+l10n_co_mc_partner_v18.avial,16,AVIAL,Anillo vial,second
+l10n_co_mc_partner_v18.bg,17,BG,Bodega,first
+l10n_co_mc_partner_v18.bl,18,BL,Bloque,first
+l10n_co_mc_partner_v18.blv,19,BLV,Boulevard,second
+l10n_co_mc_partner_v18.brr,20,BRR,Barrio,first
+l10n_co_mc_partner_v18.c,21,C,Corregimiento,first
+l10n_co_mc_partner_v18.ca,22,CA,Casa,first
+l10n_co_mc_partner_v18.cas,23,CAS,Caserío,first
+l10n_co_mc_partner_v18.cc,24,CC,Centro comercial,first
+l10n_co_mc_partner_v18.cd,25,CD,Ciudadela,first
+l10n_co_mc_partner_v18.cel,26,CEL,Célula,second
+l10n_co_mc_partner_v18.cen,27,CEN,Centro,second
+l10n_co_mc_partner_v18.cir,28,CIR,Circular,second
+l10n_co_mc_partner_v18.cl,29,CL,Calle,main
+l10n_co_mc_partner_v18.clj,30,CLJ,Callejón,first
+l10n_co_mc_partner_v18.cn,31,CN,Camino,first
+l10n_co_mc_partner_v18.con,32,CON,Conjunto residencial,first
+l10n_co_mc_partner_v18.conj,33,CONJ,Conjunto,first
+l10n_co_mc_partner_v18.cr,34,CR,Carrera,main
+l10n_co_mc_partner_v18.crt,35,CRT,Carretera,main
+l10n_co_mc_partner_v18.crv,36,CRV,Circunvalar,main
+l10n_co_mc_partner_v18.cs,37,CS,Consultorio,first
+l10n_co_mc_partner_v18.dg,38,DG,Diagonal,main
+l10n_co_mc_partner_v18.dp,39,DP,Depósito,first
+l10n_co_mc_partner_v18.dpto,40,DPTO,Departamento,first
+l10n_co_mc_partner_v18.ds,41,DS,Depósito sótano,second
+l10n_co_mc_partner_v18.ed,42,ED,Edificio,first
+l10n_co_mc_partner_v18.en,43,EN,Entrada,second
+l10n_co_mc_partner_v18.es,44,ES,Escalera,second
+l10n_co_mc_partner_v18.esq,45,ESQ,Esquina,second
+l10n_co_mc_partner_v18.este,46,ESTE,Este,second
+l10n_co_mc_partner_v18.et,47,ET,Etapa,first
+l10n_co_mc_partner_v18.ex,48,EX,Exterior,first
+l10n_co_mc_partner_v18.fca,49,FCA,Finca,first
+l10n_co_mc_partner_v18.gj,50,GJ,Garaje,second
+l10n_co_mc_partner_v18.gs,51,GS,Garaje sótano,second
+l10n_co_mc_partner_v18.gt,52,GT,Glorieta,first
+l10n_co_mc_partner_v18.hc,53,HC,Hacienda,first
+l10n_co_mc_partner_v18.hg,54,HG,Hangar,first
+l10n_co_mc_partner_v18.in,55,IN,Interior,first
+l10n_co_mc_partner_v18.ip,56,IP,Inspección de Policía,first
+l10n_co_mc_partner_v18.ipd,57,IPD,Inspección Departamental,first
+l10n_co_mc_partner_v18.ipm,58,IPM,Inspección Municipal,first
+l10n_co_mc_partner_v18.km,59,KM,Kilómetro,main
+l10n_co_mc_partner_v18.lc,60,LC,Local,first
+l10n_co_mc_partner_v18.lm,61,LM,Local mezzanine,first
+l10n_co_mc_partner_v18.lt,62,LT,Lote,first
+l10n_co_mc_partner_v18.md,63,MD,Módulo,first
+l10n_co_mc_partner_v18.mj,64,MJ,Mojón,second
+l10n_co_mc_partner_v18.mll,65,MLL,Muelle,second
+l10n_co_mc_partner_v18.mn,66,MN,Mezzanine,second
+l10n_co_mc_partner_v18.mz,67,MZ,Manzana,first
+l10n_co_mc_partner_v18.nombrevia,68,NOMBREVIA,Vías de nombre común,first
+l10n_co_mc_partner_v18.norte,69,NORTE,Norte,second
+l10n_co_mc_partner_v18.o,70,O,Oriente,second
+l10n_co_mc_partner_v18.occ,71,OCC,Occidente,second
+l10n_co_mc_partner_v18.oeste,72,OESTE,Oeste,second
+l10n_co_mc_partner_v18.of,73,OF,Oficina,second
+l10n_co_mc_partner_v18.p,74,P,Piso,second
+l10n_co_mc_partner_v18.pa,75,PA,Parcela,first
+l10n_co_mc_partner_v18.par,76,PAR,Parque,first
+l10n_co_mc_partner_v18.pd,77,PD,Predio,second
+l10n_co_mc_partner_v18.ph,78,PH,Penthouse,first
+l10n_co_mc_partner_v18.pj,79,PJ,Pasaje,second
+l10n_co_mc_partner_v18.pl,80,PL,Planta,first
+l10n_co_mc_partner_v18.pn,81,PN,Puente,first
+l10n_co_mc_partner_v18.por,82,POR,Portería,second
+l10n_co_mc_partner_v18.pos,83,POS,Poste,second
+l10n_co_mc_partner_v18.pq,84,PQ,Parqueadero,second
+l10n_co_mc_partner_v18.prj,85,PRJ,Paraje,second
+l10n_co_mc_partner_v18.ps,86,PS,Paseo,second
+l10n_co_mc_partner_v18.pt,87,PT,Puesto,second
+l10n_co_mc_partner_v18.pw,88,PW,Park Way,second
+l10n_co_mc_partner_v18.rp,89,RP,Round Point,second
+l10n_co_mc_partner_v18.sa,90,SA,Salón,second
+l10n_co_mc_partner_v18.sc,91,SC,Salón comunal,second
+l10n_co_mc_partner_v18.sd,92,SD,Salida,second
+l10n_co_mc_partner_v18.sec,93,SEC,Sector,first
+l10n_co_mc_partner_v18.sl,94,SL,Solar,second
+l10n_co_mc_partner_v18.sm,95,SM,Súper manzana,second
+l10n_co_mc_partner_v18.ss,96,SS,Semisótano,second
+l10n_co_mc_partner_v18.st,97,ST,Sótano,second
+l10n_co_mc_partner_v18.suite,98,SUITE,Suite,second
+l10n_co_mc_partner_v18.sur,99,SUR,Sur,second
+l10n_co_mc_partner_v18.ter,100,TER,Terminal,first
+l10n_co_mc_partner_v18.terpln,101,TERPLN,Terraplén,second
+l10n_co_mc_partner_v18.to,102,TO,Torre,first
+l10n_co_mc_partner_v18.tv,103,TV,Transversal,main
+l10n_co_mc_partner_v18.tz,104,TZ,Terraza,first
+l10n_co_mc_partner_v18.un,105,UN,Unidad,second
+l10n_co_mc_partner_v18.ur,106,UR,Unidad residencial,first
+l10n_co_mc_partner_v18.urb,107,URB,Urbanización,first
+l10n_co_mc_partner_v18.vrd,108,VRD,Vereda,first
+l10n_co_mc_partner_v18.vte,109,VTE,Variante,first
+l10n_co_mc_partner_v18.zf,110,ZF,Zona franca,first
+l10n_co_mc_partner_v18.zn,111,ZN,Zona,second

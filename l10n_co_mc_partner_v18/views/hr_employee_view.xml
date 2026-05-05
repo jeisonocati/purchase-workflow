@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record model="ir.ui.view" id="view_employee_form_employee">
+        <field name="name">hr_employee_form_employee</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"></field>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='private_email']" position="before">
+                <field name="work_contact_id"
+                    string="Partner"
+                    context="{
+                        'show_address': 1,
+                        'default_type': 'private',
+                        'form_view_ref': 'base.res_partner_view_form_private'}"
+                    options='{"always_reload": True, "highlight_first_line": True}'
+                    domain="[('employee', '=', False)]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

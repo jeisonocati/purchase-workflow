@@ -1,0 +1,343 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_co_mc_partner_v18
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-07-19 18:45+0000\n"
+"PO-Revision-Date: 2021-07-19 18:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_co_mc_partner_v18
+#: model:res.city,name:l10n_co_mc_partner_v18.city_co_1
+msgid "Bogotá, D.C."
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__business_name
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__business_name
+msgid "Business Name"
+msgstr "Nombre Comercial"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields.selection,name:l10n_co_mc_partner_v18.selection__res_partner__type_niff__cc
+msgid "CC"
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.actions.act_window,name:l10n_co_mc_partner_v18.action_res_ciiu
+#: model:ir.model,name:l10n_co_mc_partner_v18.model_res_ciiu
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__ciiu_ids
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner_ciiu__ciiu_id
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__ciiu_ids
+#: model:ir.ui.menu,name:l10n_co_mc_partner_v18.res_menu_res_ciiu
+#: model_terms:ir.ui.view,arch_db:l10n_co_mc_partner_v18.res_ciiu_form
+#: model_terms:ir.ui.view,arch_db:l10n_co_mc_partner_v18.res_ciiu_tree
+msgid "CIIU"
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__ciiu_id
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__ciiu_id
+msgid "CIIU Main"
+msgstr "CIIU Principal"
+
+#. module: l10n_co_mc_partner_v18
+#: model_terms:ir.ui.view,arch_db:l10n_co_mc_partner_v18.view_partner_form_employee
+msgid "CIIU's"
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields.selection,name:l10n_co_mc_partner_v18.selection__res_partner__type_niff__co
+msgid "CO"
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,help:l10n_co_mc_partner_v18.field_res_partner__employee
+#: model:ir.model.fields,help:l10n_co_mc_partner_v18.field_res_users__employee
+msgid "Check this box if this contact is an Employee."
+msgstr "Marque si el contacto es un empleado"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model,name:l10n_co_mc_partner_v18.model_res_city
+msgid "City"
+msgstr "Ciudad"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.ui.menu,name:l10n_co_mc_partner_v18.hr_menu_res_city
+msgid "Citys"
+msgstr "Ciudades"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__code
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_city__code
+msgid "Code"
+msgstr "Codigo"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__name
+msgid "Code and Description"
+msgstr "Código y Descripción"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields.selection,name:l10n_co_mc_partner_v18.selection__res_partner__type_company__company
+msgid "Company"
+msgstr "Compañía"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model,name:l10n_co_mc_partner_v18.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__create_uid
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner_ciiu__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__create_date
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner_ciiu__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_l10n_latam_identification_type__code_dian
+msgid "DIAN Code"
+msgstr "Codigo DIAN"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__dv_code
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__dv_code
+msgid "DV"
+msgstr "Dígio de Verificación"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__description
+msgid "Description"
+msgstr "Descripción"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_l10n_latam_identification_type__display_name
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__display_name
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_city__display_name
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__display_name
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner_ciiu__display_name
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__display_name
+msgid "Display Name"
+msgstr "Nombre Público"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__division
+msgid "Division"
+msgstr "División"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model,name:l10n_co_mc_partner_v18.model_hr_employee
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__employee
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__employee
+msgid "Employee"
+msgstr "Empleado"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__first_name
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__first_name
+msgid "First Name"
+msgstr "Primer Nombre"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__hasDivision
+#: model:ir.model.fields.selection,name:l10n_co_mc_partner_v18.selection__res_ciiu__hierarchy__2
+msgid "Has Division?"
+msgstr "Tiene División"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__hasParent
+#: model:ir.model.fields.selection,name:l10n_co_mc_partner_v18.selection__res_ciiu__hierarchy__1
+msgid "Has Parent?"
+msgstr "Tiene Padre?"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__hasSection
+#: model:ir.model.fields.selection,name:l10n_co_mc_partner_v18.selection__res_ciiu__hierarchy__3
+msgid "Has Section?"
+msgstr "Tiene Sección?"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__hierarchy
+msgid "Hierarchy"
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_hr_employee__id
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_l10n_latam_identification_type__id
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__id
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_city__id
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__id
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner_ciiu__id
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__id
+msgid "ID"
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__vat
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__vat
+msgid "Identification Number"
+msgstr "Número de Identificación"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,help:l10n_co_mc_partner_v18.field_res_partner__vat
+#: model:ir.model.fields,help:l10n_co_mc_partner_v18.field_res_users__vat
+msgid "Identification Number for selected type"
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__l10n_latam_identification_type_id
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__l10n_latam_identification_type_id
+msgid "Identification Type"
+msgstr "Tipo de Identificación"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model,name:l10n_co_mc_partner_v18.model_l10n_latam_identification_type
+#: model_terms:ir.ui.view,arch_db:l10n_co_mc_partner_v18.l10n_latam_identification_type_form
+msgid "Identification Types"
+msgstr "Tipos de Identificación"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_hr_employee____last_update
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_l10n_latam_identification_type____last_update
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu____last_update
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_city____last_update
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner____last_update
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner_ciiu____last_update
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users____last_update
+msgid "Last Modified on"
+msgstr "Última Modificación el"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__write_uid
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner_ciiu__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__write_date
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner_ciiu__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:res.groups,name:l10n_co_mc_partner_v18.group_change_vat_partner
+msgid "Manager Change VAT Partner"
+msgstr "Dirección: permite cambiar el ID en los terceros"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__vat_niff
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__vat_niff
+#: model:ir.model.fields,help:l10n_co_mc_partner_v18.field_res_partner__vat_niff
+#: model:ir.model.fields,help:l10n_co_mc_partner_v18.field_res_users__vat_niff
+msgid "NIF Number"
+msgstr "Número de Identificación"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__name
+msgid "Name"
+msgstr "Nombre"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields.selection,name:l10n_co_mc_partner_v18.selection__res_partner__type_company__natural
+msgid "Natural"
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__parent
+msgid "Parent"
+msgstr "Padre"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner_ciiu__partner_id
+msgid "Partner"
+msgstr "Tercero"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__second_name
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__second_name
+msgid "Second Name"
+msgstr "Segundo Nombre"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__second_surname
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__second_surname
+msgid "Second Surname"
+msgstr "Segundo Apellido"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__section
+msgid "Section"
+msgstr "Sección"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__surname
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__surname
+msgid "Surname"
+msgstr "Apellido"
+
+#. module: l10n_co_mc_partner_v18
+#: code:addons/l10n_co_mc_partner_v18/models/res_partner.py:0
+#, python-format
+msgid "The partner already exists with the NIF - "
+msgstr "No puede crear, Ya existe un contacto con el número de identificación: "
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,help:l10n_co_mc_partner_v18.field_res_partner__l10n_latam_identification_type_id
+#: model:ir.model.fields,help:l10n_co_mc_partner_v18.field_res_users__l10n_latam_identification_type_id
+msgid "The type of identification"
+msgstr "Tipo de identificación"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_ciiu__type
+msgid "Type"
+msgstr "Tipo"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__type_company
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__type_company
+msgid "Type Company"
+msgstr "Tipo de organización jurídica"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__type_niff
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__type_niff
+msgid "Type NIF"
+msgstr ""
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model,name:l10n_co_mc_partner_v18.model_res_users
+msgid "Users"
+msgstr "Usuarios"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_partner__vat_format
+#: model:ir.model.fields,field_description:l10n_co_mc_partner_v18.field_res_users__vat_format
+msgid "Vat format"
+msgstr "ID Formateado"
+
+#. module: l10n_co_mc_partner_v18
+#: code:addons/l10n_co_mc_partner_v18/models/res_partner.py:0
+#, python-format
+msgid ""
+"You are not authorized to change the identification number, please contact"
+msgstr "Usted no esta autorizado para cambiar el número de identificación, por favor contacte al administrador"
+
+#. module: l10n_co_mc_partner_v18
+#: model:ir.model,name:l10n_co_mc_partner_v18.model_res_partner_ciiu
+msgid "res.partner.ciiu"
+msgstr "Terceo - CIIU"

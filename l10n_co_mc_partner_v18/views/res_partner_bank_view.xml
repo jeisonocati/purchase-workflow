@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record model="ir.ui.view" id="view_partner_bank_tree_currency">
+        <field name="name">res.partner.bank.tree.currency</field>
+        <field name="model">res.partner.bank</field>
+        <field name="inherit_id" ref="base.view_partner_bank_tree"></field>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='bank_name']" position="after">
+                <field name="currency_id" groups="base.group_multi_currency" optional="hide"/>
+            </xpath>
+        </field>
+    </record>
+    <record model="ir.ui.view" id="view_partner_bank_form_bank">
+        <field name="name">res.partner.bank.form.bank</field>
+        <field name="model">res.partner.bank</field>
+        <field name="inherit_id" ref="base.view_partner_bank_form"></field>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='bank_id']" position="attributes">
+                <attribute name="required">True</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>

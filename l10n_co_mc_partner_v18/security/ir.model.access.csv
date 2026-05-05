@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+account_res_city,res.city,model_res_city,base.group_system,1,1,1,1
+account_res_ciiu,res.ciiu,model_res_ciiu,base.group_system,1,1,1,1
+access_generate_address_manager,generate_address_manager,model_generate_address,base.group_partner_manager,1,1,1,1
+access_res_partner_street_manager,res_partner_street_manager,model_res_partner_street,base.group_partner_manager,1,0,0,0

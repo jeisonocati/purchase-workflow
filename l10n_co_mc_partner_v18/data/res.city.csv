@@ -1,0 +1,1120 @@
+"id","name","code","zipcode","state_id:id","country_id:id"
+"city_co_1","Abejorral","5002",,base.state_co_01,base.co
+"city_co_2","Abriaquí","5004",,base.state_co_01,base.co
+"city_co_3","Alejandría","5021",,base.state_co_01,base.co
+"city_co_4","Amaga","5030",,base.state_co_01,base.co
+"city_co_5","Amalfi","5031",,base.state_co_01,base.co
+"city_co_6","Andes","5034",,base.state_co_01,base.co
+"city_co_7","Angelopolis","5036",,base.state_co_01,base.co
+"city_co_8","Angostura","5038",,base.state_co_01,base.co
+"city_co_9","Anorí","5040",,base.state_co_01,base.co
+"city_co_10","Anza","5044",,base.state_co_01,base.co
+"city_co_11","Apartadó","5045",,base.state_co_01,base.co
+"city_co_12","Arboletes","5051",,base.state_co_01,base.co
+"city_co_13","Argelia","5055",,base.state_co_01,base.co
+"city_co_14","Armenia","5059",,base.state_co_01,base.co
+"city_co_15","Barbosa","5079",,base.state_co_01,base.co
+"city_co_16","Bello","5088",,base.state_co_01,base.co
+"city_co_17","Belmira","5086",,base.state_co_01,base.co
+"city_co_18","Betania","5091",,base.state_co_01,base.co
+"city_co_19","Betulia","5093",,base.state_co_01,base.co
+"city_co_20","Briceño","5107",,base.state_co_01,base.co
+"city_co_21","Buriticá","5113",,base.state_co_01,base.co
+"city_co_22","Caicedo","5125",,base.state_co_01,base.co
+"city_co_23","Caldas","5129",,base.state_co_01,base.co
+"city_co_24","Campamento","5134",,base.state_co_01,base.co
+"city_co_25","Caracolí","5142",,base.state_co_01,base.co
+"city_co_26","Caramanta","5145",,base.state_co_01,base.co
+"city_co_27","Carepa","5147",,base.state_co_01,base.co
+"city_co_28","Carmen De Viboral","5148",,base.state_co_01,base.co
+"city_co_29","Carolina","5150",,base.state_co_01,base.co
+"city_co_30","Caucasia","5154",,base.state_co_01,base.co
+"city_co_31","Cañasgordas","5138",,base.state_co_01,base.co
+"city_co_32","Chigorodó","5172",,base.state_co_01,base.co
+"city_co_33","Cisneros","5190",,base.state_co_01,base.co
+"city_co_34","Ciudad Bolívar","5101",,base.state_co_01,base.co
+"city_co_35","Cocorná","5197",,base.state_co_01,base.co
+"city_co_36","Concepción","5206",,base.state_co_01,base.co
+"city_co_37","Concordia","5209",,base.state_co_01,base.co
+"city_co_38","Copacabana","5212",,base.state_co_01,base.co
+"city_co_39","Cáceres","5120",,base.state_co_01,base.co
+"city_co_40","Dabeiba","5234",,base.state_co_01,base.co
+"city_co_41","Don Matias","5237",,base.state_co_01,base.co
+"city_co_42","Ebéjico","5240",,base.state_co_01,base.co
+"city_co_43","El Bagre","5250",,base.state_co_01,base.co
+"city_co_44","Entrerrios","5264",,base.state_co_01,base.co
+"city_co_45","Envigado","5266",,base.state_co_01,base.co
+"city_co_46","Fredonia","5282",,base.state_co_01,base.co
+"city_co_47","Frontino","5284",,base.state_co_01,base.co
+"city_co_48","Giraldo","5306",,base.state_co_01,base.co
+"city_co_49","Girardota","5308",,base.state_co_01,base.co
+"city_co_50","Granada","5313",,base.state_co_01,base.co
+"city_co_51","Guadalupe","5315",,base.state_co_01,base.co
+"city_co_52","Guarne","5318",,base.state_co_01,base.co
+"city_co_53","Guatape","5321",,base.state_co_01,base.co
+"city_co_54","Gómez Plata","5310",,base.state_co_01,base.co
+"city_co_55","Heliconia","5347",,base.state_co_01,base.co
+"city_co_56","Hispania","5353",,base.state_co_01,base.co
+"city_co_57","Itagui","5360",,base.state_co_01,base.co
+"city_co_58","Ituango","5361",,base.state_co_01,base.co
+"city_co_59","Jardín","5364",,base.state_co_01,base.co
+"city_co_60","Jericó","5368",,base.state_co_01,base.co
+"city_co_61","La Ceja","5376",,base.state_co_01,base.co
+"city_co_62","La Estrella","5380",,base.state_co_01,base.co
+"city_co_63","La Pintada","5390",,base.state_co_01,base.co
+"city_co_64","La Unión","5400",,base.state_co_01,base.co
+"city_co_65","Liborina","5411",,base.state_co_01,base.co
+"city_co_66","Maceo","5425",,base.state_co_01,base.co
+"city_co_67","Marinilla","5440",,base.state_co_01,base.co
+"city_co_68","Medellín","5001",,base.state_co_01,base.co
+"city_co_69","Montebello","5467",,base.state_co_01,base.co
+"city_co_70","Murindó","5475",,base.state_co_01,base.co
+"city_co_71","Mutata","5480",,base.state_co_01,base.co
+"city_co_72","Nariño","5483",,base.state_co_01,base.co
+"city_co_73","Nechí","5495",,base.state_co_01,base.co
+"city_co_74","Necoclí","5490",,base.state_co_01,base.co
+"city_co_75","Olaya","5501",,base.state_co_01,base.co
+"city_co_76","Peque","5543",,base.state_co_01,base.co
+"city_co_77","Peñol","5541",,base.state_co_01,base.co
+"city_co_78","Pueblorrico","5576",,base.state_co_01,base.co
+"city_co_79","Puerto Berrio","5579",,base.state_co_01,base.co
+"city_co_80","Puerto Nare","5585",,base.state_co_01,base.co
+"city_co_81","Puerto Triunfo","5591",,base.state_co_01,base.co
+"city_co_82","Remedios","5604",,base.state_co_01,base.co
+"city_co_83","Retiro","5607",,base.state_co_01,base.co
+"city_co_84","Rionegro","5615",,base.state_co_01,base.co
+"city_co_85","Sabanalarga","5628",,base.state_co_01,base.co
+"city_co_86","Sabaneta","5631",,base.state_co_01,base.co
+"city_co_87","Salgar","5642",,base.state_co_01,base.co
+"city_co_88","San Andrés","5647",,base.state_co_01,base.co
+"city_co_89","San Carlos","5649",,base.state_co_01,base.co
+"city_co_90","San Francisco","5652",,base.state_co_01,base.co
+"city_co_91","San Jerónimo","5656",,base.state_co_01,base.co
+"city_co_92","San José De La Montaña","5658",,base.state_co_01,base.co
+"city_co_93","San Juan De Uraba","5659",,base.state_co_01,base.co
+"city_co_94","San Luis","5660",,base.state_co_01,base.co
+"city_co_95","San Pedro","5664",,base.state_co_01,base.co
+"city_co_96","San Pedro De Uraba","5665",,base.state_co_01,base.co
+"city_co_97","San Rafael","5667",,base.state_co_01,base.co
+"city_co_98","San Roque","5670",,base.state_co_01,base.co
+"city_co_99","San Vicente","5674",,base.state_co_01,base.co
+"city_co_100","Santa Barbara","5679",,base.state_co_01,base.co
+"city_co_101","Santa Rosa De Osos","5686",,base.state_co_01,base.co
+"city_co_102","Santafé De Antioquia","5042",,base.state_co_01,base.co
+"city_co_103","Santo Domingo","5690",,base.state_co_01,base.co
+"city_co_104","Santuario","5697",,base.state_co_01,base.co
+"city_co_105","Segovia","5736",,base.state_co_01,base.co
+"city_co_106","Sonson","5756",,base.state_co_01,base.co
+"city_co_107","Sopetran","5761",,base.state_co_01,base.co
+"city_co_108","Tarazá","5790",,base.state_co_01,base.co
+"city_co_109","Tarso","5792",,base.state_co_01,base.co
+"city_co_110","Titiribí","5809",,base.state_co_01,base.co
+"city_co_111","Toledo","5819",,base.state_co_01,base.co
+"city_co_112","Turbo","5837",,base.state_co_01,base.co
+"city_co_113","Támesis","5789",,base.state_co_01,base.co
+"city_co_114","Uramita","5842",,base.state_co_01,base.co
+"city_co_115","Urrao","5847",,base.state_co_01,base.co
+"city_co_116","Valdivia","5854",,base.state_co_01,base.co
+"city_co_117","Valparaiso","5856",,base.state_co_01,base.co
+"city_co_118","Vegachí","5858",,base.state_co_01,base.co
+"city_co_119","Venecia","5861",,base.state_co_01,base.co
+"city_co_120","Vigía Del Fuerte","5873",,base.state_co_01,base.co
+"city_co_121","Yalí","5885",,base.state_co_01,base.co
+"city_co_122","Yarumal","5887",,base.state_co_01,base.co
+"city_co_123","Yolombó","5890",,base.state_co_01,base.co
+"city_co_124","Yondó","5893",,base.state_co_01,base.co
+"city_co_125","Zaragoza","5895",,base.state_co_01,base.co
+"city_co_126","El Encanto","91263",,base.state_co_29,base.co
+"city_co_127","La Chorrera","91405",,base.state_co_29,base.co
+"city_co_128","La Pedrera","91407",,base.state_co_29,base.co
+"city_co_129","La Victoria","91430",,base.state_co_29,base.co
+"city_co_130","Leticia","91001",,base.state_co_29,base.co
+"city_co_131","Miriti - Paraná","91460",,base.state_co_29,base.co
+"city_co_132","Puerto Alegria","91530",,base.state_co_29,base.co
+"city_co_133","Puerto Arica","91536",,base.state_co_29,base.co
+"city_co_134","Puerto Nariño","91540",,base.state_co_29,base.co
+"city_co_135","Puerto Santander","91669",,base.state_co_29,base.co
+"city_co_136","Tarapacá","91798",,base.state_co_29,base.co
+"city_co_137","Arauca","81001",,base.state_co_25,base.co
+"city_co_138","Arauquita","81065",,base.state_co_25,base.co
+"city_co_139","Cravo Norte","81220",,base.state_co_25,base.co
+"city_co_140","Fortul","81300",,base.state_co_25,base.co
+"city_co_141","Puerto Rondón","81591",,base.state_co_25,base.co
+"city_co_142","Saravena","81736",,base.state_co_25,base.co
+"city_co_143","Tame","81794",,base.state_co_25,base.co
+"city_co_144","Baranoa","8078",,base.state_co_02,base.co
+"city_co_145","Barranquilla","8001",,base.state_co_02,base.co
+"city_co_146","Campo De La Cruz","8137",,base.state_co_02,base.co
+"city_co_147","Candelaria","8141",,base.state_co_02,base.co
+"city_co_148","Galapa","8296",,base.state_co_02,base.co
+"city_co_149","Juan De Acosta","8372",,base.state_co_02,base.co
+"city_co_150","Luruaco","8421",,base.state_co_02,base.co
+"city_co_151","Malambo","8433",,base.state_co_02,base.co
+"city_co_152","Manati","8436",,base.state_co_02,base.co
+"city_co_153","Palmar De Varela","8520",,base.state_co_02,base.co
+"city_co_154","Piojó","8549",,base.state_co_02,base.co
+"city_co_155","Polonuevo","8558",,base.state_co_02,base.co
+"city_co_156","Ponedera","8560",,base.state_co_02,base.co
+"city_co_157","Puerto Colombia","8573",,base.state_co_02,base.co
+"city_co_158","Repelon","8606",,base.state_co_02,base.co
+"city_co_159","Sabanagrande","8634",,base.state_co_02,base.co
+"city_co_160","Sabanalarga","8638",,base.state_co_02,base.co
+"city_co_161","Santa Lucia","8675",,base.state_co_02,base.co
+"city_co_162","Santo Tomas","8685",,base.state_co_02,base.co
+"city_co_163","Soledad","8758",,base.state_co_02,base.co
+"city_co_164","Suan","8770",,base.state_co_02,base.co
+"city_co_165","Tubara","8832",,base.state_co_02,base.co
+"city_co_166","Usiacuri","8849",,base.state_co_02,base.co
+"city_co_167","Bogota D.C.","11001",,base.state_co_03,base.co
+"city_co_168","Achí","13006",,base.state_co_04,base.co
+"city_co_169","Altos Del Rosario","13030",,base.state_co_04,base.co
+"city_co_170","Arenal","13042",,base.state_co_04,base.co
+"city_co_171","Arjona","13052",,base.state_co_04,base.co
+"city_co_172","Arroyohondo","13062",,base.state_co_04,base.co
+"city_co_173","Barranco De Loba","13074",,base.state_co_04,base.co
+"city_co_174","Calamar","13140",,base.state_co_04,base.co
+"city_co_175","Cantagallo","13160",,base.state_co_04,base.co
+"city_co_176","Carmen De Bolívar","13244",,base.state_co_04,base.co
+"city_co_177","Cartagena","13001",,base.state_co_04,base.co
+"city_co_178","Cicuco","13188",,base.state_co_04,base.co
+"city_co_179","Clemencia","13222",,base.state_co_04,base.co
+"city_co_180","Córdoba","13212",,base.state_co_04,base.co
+"city_co_181","El Guamo","13248",,base.state_co_04,base.co
+"city_co_182","El Peñon","13268",,base.state_co_04,base.co
+"city_co_183","Hatillo De Loba","13300",,base.state_co_04,base.co
+"city_co_184","Magangué","13430",,base.state_co_04,base.co
+"city_co_185","Mahates","13433",,base.state_co_04,base.co
+"city_co_186","Margarita","13440",,base.state_co_04,base.co
+"city_co_187","María La Baja","13442",,base.state_co_04,base.co
+"city_co_188","Mompós","13468",,base.state_co_04,base.co
+"city_co_189","Montecristo","13458",,base.state_co_04,base.co
+"city_co_190","Morales","13473",,base.state_co_04,base.co
+"city_co_191","Pinillos","13549",,base.state_co_04,base.co
+"city_co_192","Regidor","13580",,base.state_co_04,base.co
+"city_co_193","Río Viejo","13600",,base.state_co_04,base.co
+"city_co_194","San Cristobal","13620",,base.state_co_04,base.co
+"city_co_195","San Estanislao","13647",,base.state_co_04,base.co
+"city_co_196","San Fernando","13650",,base.state_co_04,base.co
+"city_co_197","San Jacinto","13654",,base.state_co_04,base.co
+"city_co_198","San Jacinto Del Cauca","13655",,base.state_co_04,base.co
+"city_co_199","San Juan Nepomuceno","13657",,base.state_co_04,base.co
+"city_co_200","San Martin De Loba","13667",,base.state_co_04,base.co
+"city_co_201","San Pablo","13670",,base.state_co_04,base.co
+"city_co_202","Santa Catalina","13673",,base.state_co_04,base.co
+"city_co_203","Santa Rosa De Lima","13683",,base.state_co_04,base.co
+"city_co_204","Santa Rosa Del Sur","13688",,base.state_co_04,base.co
+"city_co_205","Simití","13744",,base.state_co_04,base.co
+"city_co_206","Soplaviento","13760",,base.state_co_04,base.co
+"city_co_207","Talaigua Nuevo","13780",,base.state_co_04,base.co
+"city_co_208","Tiquisio","13810",,base.state_co_04,base.co
+"city_co_209","Turbaco","13836",,base.state_co_04,base.co
+"city_co_210","Turbana","13838",,base.state_co_04,base.co
+"city_co_211","Villanueva","13873",,base.state_co_04,base.co
+"city_co_212","Zambrano","13894",,base.state_co_04,base.co
+"city_co_213","Almeida","15022",,base.state_co_05,base.co
+"city_co_214","Aquitania","15047",,base.state_co_05,base.co
+"city_co_215","Arcabuco","15051",,base.state_co_05,base.co
+"city_co_216","Belén","15087",,base.state_co_05,base.co
+"city_co_217","Berbeo","15090",,base.state_co_05,base.co
+"city_co_218","Betéitiva","15092",,base.state_co_05,base.co
+"city_co_219","Boavita","15097",,base.state_co_05,base.co
+"city_co_220","Boyacá","15104",,base.state_co_05,base.co
+"city_co_221","Briceño","15106",,base.state_co_05,base.co
+"city_co_222","Buenavista","15109",,base.state_co_05,base.co
+"city_co_223","Busbanzá","15114",,base.state_co_05,base.co
+"city_co_224","Caldas","15131",,base.state_co_05,base.co
+"city_co_225","Campohermoso","15135",,base.state_co_05,base.co
+"city_co_226","Cerinza","15162",,base.state_co_05,base.co
+"city_co_227","Chinavita","15172",,base.state_co_05,base.co
+"city_co_228","Chiquinquirá","15176",,base.state_co_05,base.co
+"city_co_229","Chiscas","15180",,base.state_co_05,base.co
+"city_co_230","Chita","15183",,base.state_co_05,base.co
+"city_co_231","Chitaraque","15185",,base.state_co_05,base.co
+"city_co_232","Chivatá","15187",,base.state_co_05,base.co
+"city_co_233","Chivor","15236",,base.state_co_05,base.co
+"city_co_234","Chíquiza","15232",,base.state_co_05,base.co
+"city_co_235","Ciénega","15189",,base.state_co_05,base.co
+"city_co_236","Coper","15212",,base.state_co_05,base.co
+"city_co_237","Corrales","15215",,base.state_co_05,base.co
+"city_co_238","Covarachía","15218",,base.state_co_05,base.co
+"city_co_239","Cubará","15223",,base.state_co_05,base.co
+"city_co_240","Cucaita","15224",,base.state_co_05,base.co
+"city_co_241","Cuítiva","15226",,base.state_co_05,base.co
+"city_co_242","Cómbita","15204",,base.state_co_05,base.co
+"city_co_243","Duitama","15238",,base.state_co_05,base.co
+"city_co_244","El Cocuy","15244",,base.state_co_05,base.co
+"city_co_245","El Espino","15248",,base.state_co_05,base.co
+"city_co_246","Firavitoba","15272",,base.state_co_05,base.co
+"city_co_247","Floresta","15276",,base.state_co_05,base.co
+"city_co_248","Gachantivá","15293",,base.state_co_05,base.co
+"city_co_249","Gameza","15296",,base.state_co_05,base.co
+"city_co_250","Garagoa","15299",,base.state_co_05,base.co
+"city_co_251","Guacamayas","15317",,base.state_co_05,base.co
+"city_co_252","Guateque","15322",,base.state_co_05,base.co
+"city_co_253","Guayatá","15325",,base.state_co_05,base.co
+"city_co_254","Güicán","15332",,base.state_co_05,base.co
+"city_co_255","Iza","15362",,base.state_co_05,base.co
+"city_co_256","Jenesano","15367",,base.state_co_05,base.co
+"city_co_257","Jericó","15368",,base.state_co_05,base.co
+"city_co_258","La Capilla","15380",,base.state_co_05,base.co
+"city_co_259","La Uvita","15403",,base.state_co_05,base.co
+"city_co_260","La Victoria","15401",,base.state_co_05,base.co
+"city_co_261","Labranzagrande","15377",,base.state_co_05,base.co
+"city_co_262","Macanal","15425",,base.state_co_05,base.co
+"city_co_263","Maripí","15442",,base.state_co_05,base.co
+"city_co_264","Miraflores","15455",,base.state_co_05,base.co
+"city_co_265","Mongua","15464",,base.state_co_05,base.co
+"city_co_266","Monguí","15466",,base.state_co_05,base.co
+"city_co_267","Moniquirá","15469",,base.state_co_05,base.co
+"city_co_268","Motavita","15476",,base.state_co_05,base.co
+"city_co_269","Muzo","15480",,base.state_co_05,base.co
+"city_co_270","Nobsa","15491",,base.state_co_05,base.co
+"city_co_271","Nuevo Colón","15494",,base.state_co_05,base.co
+"city_co_272","Oicatá","15500",,base.state_co_05,base.co
+"city_co_273","Otanche","15507",,base.state_co_05,base.co
+"city_co_274","Pachavita","15511",,base.state_co_05,base.co
+"city_co_275","Paipa","15516",,base.state_co_05,base.co
+"city_co_276","Pajarito","15518",,base.state_co_05,base.co
+"city_co_277","Panqueba","15522",,base.state_co_05,base.co
+"city_co_278","Pauna","15531",,base.state_co_05,base.co
+"city_co_279","Paya","15533",,base.state_co_05,base.co
+"city_co_280","Paz De Río","15537",,base.state_co_05,base.co
+"city_co_281","Pesca","15542",,base.state_co_05,base.co
+"city_co_282","Pisba","15550",,base.state_co_05,base.co
+"city_co_283","Puerto Boyaca","15572",,base.state_co_05,base.co
+"city_co_284","Páez","15514",,base.state_co_05,base.co
+"city_co_285","Quípama","15580",,base.state_co_05,base.co
+"city_co_286","Ramiriquí","15599",,base.state_co_05,base.co
+"city_co_287","Rondón","15621",,base.state_co_05,base.co
+"city_co_288","Ráquira","15600",,base.state_co_05,base.co
+"city_co_289","Saboyá","15632",,base.state_co_05,base.co
+"city_co_290","Samacá","15646",,base.state_co_05,base.co
+"city_co_291","San Eduardo","15660",,base.state_co_05,base.co
+"city_co_292","San José De Pare","15664",,base.state_co_05,base.co
+"city_co_293","San Luis De Gaceno","15667",,base.state_co_05,base.co
+"city_co_294","San Mateo","15673",,base.state_co_05,base.co
+"city_co_295","San Miguel De Sema","15676",,base.state_co_05,base.co
+"city_co_296","San Pablo Borbur","15681",,base.state_co_05,base.co
+"city_co_297","San Rosa Viterbo","15693",,base.state_co_05,base.co
+"city_co_298","Santa María","15690",,base.state_co_05,base.co
+"city_co_299","Santa Sofía","15696",,base.state_co_05,base.co
+"city_co_300","Santana","15686",,base.state_co_05,base.co
+"city_co_301","Sativanorte","15720",,base.state_co_05,base.co
+"city_co_302","Sativasur","15723",,base.state_co_05,base.co
+"city_co_303","Siachoque","15740",,base.state_co_05,base.co
+"city_co_304","Soatá","15753",,base.state_co_05,base.co
+"city_co_305","Socha","15757",,base.state_co_05,base.co
+"city_co_306","Socotá","15755",,base.state_co_05,base.co
+"city_co_307","Sogamoso","15759",,base.state_co_05,base.co
+"city_co_308","Somondoco","15761",,base.state_co_05,base.co
+"city_co_309","Sora","15762",,base.state_co_05,base.co
+"city_co_310","Soracá","15764",,base.state_co_05,base.co
+"city_co_311","Sotaquirá","15763",,base.state_co_05,base.co
+"city_co_312","Susacón","15774",,base.state_co_05,base.co
+"city_co_313","Sutamarchán","15776",,base.state_co_05,base.co
+"city_co_314","Sutatenza","15778",,base.state_co_05,base.co
+"city_co_315","Sáchica","15638",,base.state_co_05,base.co
+"city_co_316","Tasco","15790",,base.state_co_05,base.co
+"city_co_317","Tenza","15798",,base.state_co_05,base.co
+"city_co_318","Tibaná","15804",,base.state_co_05,base.co
+"city_co_319","Tibasosa","15806",,base.state_co_05,base.co
+"city_co_320","Tinjacá","15808",,base.state_co_05,base.co
+"city_co_321","Tipacoque","15810",,base.state_co_05,base.co
+"city_co_322","Toca","15814",,base.state_co_05,base.co
+"city_co_323","Togüí","15816",,base.state_co_05,base.co
+"city_co_324","Tota","15822",,base.state_co_05,base.co
+"city_co_325","Tunja","15001",,base.state_co_05,base.co
+"city_co_326","Tununguá","15832",,base.state_co_05,base.co
+"city_co_327","Turmequé","15835",,base.state_co_05,base.co
+"city_co_328","Tuta","15837",,base.state_co_05,base.co
+"city_co_329","Tutazá","15839",,base.state_co_05,base.co
+"city_co_330","Tópaga","15820",,base.state_co_05,base.co
+"city_co_331","Umbita","15842",,base.state_co_05,base.co
+"city_co_332","Ventaquemada","15861",,base.state_co_05,base.co
+"city_co_333","Villa De Leyva","15407",,base.state_co_05,base.co
+"city_co_334","Viracachá","15879",,base.state_co_05,base.co
+"city_co_335","Zetaquira","15897",,base.state_co_05,base.co
+"city_co_336","Aguadas","17013",,base.state_co_05,base.co
+"city_co_337","Anserma","17042",,base.state_co_05,base.co
+"city_co_338","Aranzazu","17050",,base.state_co_05,base.co
+"city_co_339","Belalcázar","17088",,base.state_co_05,base.co
+"city_co_340","Chinchina","17174",,base.state_co_05,base.co
+"city_co_341","Filadelfia","17272",,base.state_co_05,base.co
+"city_co_342","La Dorada","17380",,base.state_co_05,base.co
+"city_co_343","La Merced","17388",,base.state_co_05,base.co
+"city_co_344","Manizales","17001",,base.state_co_05,base.co
+"city_co_345","Manzanares","17433",,base.state_co_05,base.co
+"city_co_346","Marmato","17442",,base.state_co_05,base.co
+"city_co_347","Marquetalia","17444",,base.state_co_05,base.co
+"city_co_348","Marulanda","17446",,base.state_co_05,base.co
+"city_co_349","Neira","17486",,base.state_co_05,base.co
+"city_co_350","Norcasia","17495",,base.state_co_05,base.co
+"city_co_351","Palestina","17524",,base.state_co_05,base.co
+"city_co_352","Pensilvania","17541",,base.state_co_05,base.co
+"city_co_353","Pácora","17513",,base.state_co_05,base.co
+"city_co_354","Riosucio","17614",,base.state_co_05,base.co
+"city_co_355","Risaralda","17616",,base.state_co_05,base.co
+"city_co_356","Salamina","17653",,base.state_co_05,base.co
+"city_co_357","Samaná","17662",,base.state_co_05,base.co
+"city_co_358","San José","17665",,base.state_co_05,base.co
+"city_co_359","Supía","17777",,base.state_co_05,base.co
+"city_co_360","Victoria","17867",,base.state_co_05,base.co
+"city_co_361","Villamaria","17873",,base.state_co_05,base.co
+"city_co_362","Viterbo","17877",,base.state_co_05,base.co
+"city_co_363","Albania","18029",,base.state_co_07,base.co
+"city_co_364","Belén De Los Andaquies","18094",,base.state_co_07,base.co
+"city_co_365","Cartagena Del Chairá","18150",,base.state_co_07,base.co
+"city_co_366","Currillo","18205",,base.state_co_07,base.co
+"city_co_367","El Doncello","18247",,base.state_co_07,base.co
+"city_co_368","El Paujil","18256",,base.state_co_07,base.co
+"city_co_369","Florencia","18001",,base.state_co_07,base.co
+"city_co_370","La Montañita","18410",,base.state_co_07,base.co
+"city_co_371","Milan","18460",,base.state_co_07,base.co
+"city_co_372","Morelia","18479",,base.state_co_07,base.co
+"city_co_373","Puerto Rico","18592",,base.state_co_07,base.co
+"city_co_374","San Jose Del Fragua","18610",,base.state_co_07,base.co
+"city_co_375","San Vicente Del Caguán","18753",,base.state_co_07,base.co
+"city_co_376","Solano","18756",,base.state_co_07,base.co
+"city_co_377","Solita","18785",,base.state_co_07,base.co
+"city_co_378","Valparaiso","18860",,base.state_co_07,base.co
+"city_co_379","Aguazul","85010",,base.state_co_26,base.co
+"city_co_380","Chameza","85015",,base.state_co_26,base.co
+"city_co_381","Hato Corozal","85125",,base.state_co_26,base.co
+"city_co_382","La Salina","85136",,base.state_co_26,base.co
+"city_co_383","Maní","85139",,base.state_co_26,base.co
+"city_co_384","Monterrey","85162",,base.state_co_26,base.co
+"city_co_385","Nunchía","85225",,base.state_co_26,base.co
+"city_co_386","Orocué","85230",,base.state_co_26,base.co
+"city_co_387","Paz De Ariporo","85250",,base.state_co_26,base.co
+"city_co_388","Pore","85263",,base.state_co_26,base.co
+"city_co_389","Recetor","85279",,base.state_co_26,base.co
+"city_co_390","Sabanalarga","85300",,base.state_co_26,base.co
+"city_co_391","San Luis De Palenque","85325",,base.state_co_26,base.co
+"city_co_392","Sácama","85315",,base.state_co_26,base.co
+"city_co_393","Tauramena","85410",,base.state_co_26,base.co
+"city_co_394","Trinidad","85430",,base.state_co_26,base.co
+"city_co_395","Támara","85400",,base.state_co_26,base.co
+"city_co_396","Villanueva","85440",,base.state_co_26,base.co
+"city_co_397","Yopal","85001",,base.state_co_26,base.co
+"city_co_398","Almaguer","19022",,base.state_co_08,base.co
+"city_co_399","Argelia","19050",,base.state_co_08,base.co
+"city_co_400","Balboa","19075",,base.state_co_08,base.co
+"city_co_401","Bolívar","19100",,base.state_co_08,base.co
+"city_co_402","Buenos Aires","19110",,base.state_co_08,base.co
+"city_co_403","Cajibío","19130",,base.state_co_08,base.co
+"city_co_404","Caldono","19137",,base.state_co_08,base.co
+"city_co_405","Caloto","19142",,base.state_co_08,base.co
+"city_co_406","Corinto","19212",,base.state_co_08,base.co
+"city_co_407","El Tambo","19256",,base.state_co_08,base.co
+"city_co_408","Florencia","19290",,base.state_co_08,base.co
+"city_co_409","Guapi","19318",,base.state_co_08,base.co
+"city_co_410","Inzá","19355",,base.state_co_08,base.co
+"city_co_411","Jambalo","19364",,base.state_co_08,base.co
+"city_co_412","La Sierra","19392",,base.state_co_08,base.co
+"city_co_413","La Vega","19397",,base.state_co_08,base.co
+"city_co_414","Lopez","19418",,base.state_co_08,base.co
+"city_co_415","Mercaderes","19450",,base.state_co_08,base.co
+"city_co_416","Miranda","19455",,base.state_co_08,base.co
+"city_co_417","Morales","19473",,base.state_co_08,base.co
+"city_co_418","Padilla","19513",,base.state_co_08,base.co
+"city_co_419","Paez","19517",,base.state_co_08,base.co
+"city_co_420","Patia","19532",,base.state_co_08,base.co
+"city_co_421","Piamonte","19533",,base.state_co_08,base.co
+"city_co_422","Piendamo","19548",,base.state_co_08,base.co
+"city_co_423","Popayán","19001",,base.state_co_08,base.co
+"city_co_424","Puerto Tejada","19573",,base.state_co_08,base.co
+"city_co_425","Purace","19585",,base.state_co_08,base.co
+"city_co_426","Rosas","19622",,base.state_co_08,base.co
+"city_co_427","San Sebastian","19693",,base.state_co_08,base.co
+"city_co_428","Santa Rosa","19701",,base.state_co_08,base.co
+"city_co_429","Santander De Quilichao","19698",,base.state_co_08,base.co
+"city_co_430","Silvia","19743",,base.state_co_08,base.co
+"city_co_431","Sotara","19760",,base.state_co_08,base.co
+"city_co_432","Suarez","19780",,base.state_co_08,base.co
+"city_co_433","Sucre","19785",,base.state_co_08,base.co
+"city_co_434","Timbio","19807",,base.state_co_08,base.co
+"city_co_435","Timbiqui","19809",,base.state_co_08,base.co
+"city_co_436","Toribio","19821",,base.state_co_08,base.co
+"city_co_437","Totoro","19824",,base.state_co_08,base.co
+"city_co_438","Villa Rica","19845",,base.state_co_08,base.co
+"city_co_439","Aguachica","20011",,base.state_co_09,base.co
+"city_co_440","Agustín Codazzi","20013",,base.state_co_09,base.co
+"city_co_441","Astrea","20032",,base.state_co_09,base.co
+"city_co_442","Becerril","20045",,base.state_co_09,base.co
+"city_co_443","Bosconia","20060",,base.state_co_09,base.co
+"city_co_444","Chimichagua","20175",,base.state_co_09,base.co
+"city_co_445","Chiriguana","20178",,base.state_co_09,base.co
+"city_co_446","Curumaní","20228",,base.state_co_09,base.co
+"city_co_447","El Copey","20238",,base.state_co_09,base.co
+"city_co_448","El Paso","20250",,base.state_co_09,base.co
+"city_co_449","Gamarra","20295",,base.state_co_09,base.co
+"city_co_450","González","20310",,base.state_co_09,base.co
+"city_co_451","La Gloria","20383",,base.state_co_09,base.co
+"city_co_452","La Jagua De Ibirico","20400",,base.state_co_09,base.co
+"city_co_453","La Paz","20621",,base.state_co_09,base.co
+"city_co_454","Manaure","20443",,base.state_co_09,base.co
+"city_co_455","Pailitas","20517",,base.state_co_09,base.co
+"city_co_456","Pelaya","20550",,base.state_co_09,base.co
+"city_co_457","Pueblo Bello","20570",,base.state_co_09,base.co
+"city_co_458","Río De Oro","20614",,base.state_co_09,base.co
+"city_co_459","San Alberto","20710",,base.state_co_09,base.co
+"city_co_460","San Diego","20750",,base.state_co_09,base.co
+"city_co_461","San Martín","20770",,base.state_co_09,base.co
+"city_co_462","Tamalameque","20787",,base.state_co_09,base.co
+"city_co_463","Valledupar","20001",,base.state_co_09,base.co
+"city_co_464","Acandí","27006",,base.state_co_12,base.co
+"city_co_465","Alto Baudó","27025",,base.state_co_12,base.co
+"city_co_466","Atrato","27050",,base.state_co_12,base.co
+"city_co_467","Bagadó","27073",,base.state_co_12,base.co
+"city_co_468","Bahía Solano","27075",,base.state_co_12,base.co
+"city_co_469","Bajo Baudó","27077",,base.state_co_12,base.co
+"city_co_470","Belén De Bajira","27086",,base.state_co_12,base.co
+"city_co_471","Bojaya","27099",,base.state_co_12,base.co
+"city_co_472","Canton De San Pablo","27135",,base.state_co_12,base.co
+"city_co_473","Carmén Del Darién","27150",,base.state_co_12,base.co
+"city_co_474","Certegui","27160",,base.state_co_12,base.co
+"city_co_475","Condoto","27205",,base.state_co_12,base.co
+"city_co_476","El Carmen De Atrato","27245",,base.state_co_12,base.co
+"city_co_477","El Litoral Del San Juan","27250",,base.state_co_12,base.co
+"city_co_478","Itsmina","27361",,base.state_co_12,base.co
+"city_co_479","Juradó","27372",,base.state_co_12,base.co
+"city_co_480","Lloró","27413",,base.state_co_12,base.co
+"city_co_481","Medio Atrato","27425",,base.state_co_12,base.co
+"city_co_482","Medio Baudó","27430",,base.state_co_12,base.co
+"city_co_483","Medio San Juan","27450",,base.state_co_12,base.co
+"city_co_484","Nuquí","27495",,base.state_co_12,base.co
+"city_co_485","Nóvita","27491",,base.state_co_12,base.co
+"city_co_486","Quibdó","27001",,base.state_co_12,base.co
+"city_co_487","Rio Quito","27600",,base.state_co_12,base.co
+"city_co_488","Riosucio","27615",,base.state_co_12,base.co
+"city_co_489","Río Frío","27580",,base.state_co_12,base.co
+"city_co_490","San José Del Palmar","27660",,base.state_co_12,base.co
+"city_co_491","Sipí","27745",,base.state_co_12,base.co
+"city_co_492","Tadó","27787",,base.state_co_12,base.co
+"city_co_493","Unguía","27800",,base.state_co_12,base.co
+"city_co_494","Union Panamericana","27810",,base.state_co_12,base.co
+"city_co_495","Ayapel","23068",,base.state_co_10,base.co
+"city_co_496","Buenavista","23079",,base.state_co_10,base.co
+"city_co_497","Canalete","23090",,base.state_co_10,base.co
+"city_co_498","Cereté","23162",,base.state_co_10,base.co
+"city_co_499","Chimá","23168",,base.state_co_10,base.co
+"city_co_500","Chinú","23182",,base.state_co_10,base.co
+"city_co_501","Ciénaga De Oro","23189",,base.state_co_10,base.co
+"city_co_502","Cotorra","23300",,base.state_co_10,base.co
+"city_co_503","La Apartada","23350",,base.state_co_10,base.co
+"city_co_504","Lorica","23417",,base.state_co_10,base.co
+"city_co_505","Los Córdobas","23419",,base.state_co_10,base.co
+"city_co_506","Momil","23464",,base.state_co_10,base.co
+"city_co_507","Montelíbano","23466",,base.state_co_10,base.co
+"city_co_508","Montería","23001",,base.state_co_10,base.co
+"city_co_509","Moñitos","23500",,base.state_co_10,base.co
+"city_co_510","Planeta Rica","23555",,base.state_co_10,base.co
+"city_co_511","Pueblo Nuevo","23570",,base.state_co_10,base.co
+"city_co_512","Puerto Escondido","23574",,base.state_co_10,base.co
+"city_co_513","Puerto Libertador","23580",,base.state_co_10,base.co
+"city_co_514","Purísima","23586",,base.state_co_10,base.co
+"city_co_515","Sahagún","23660",,base.state_co_10,base.co
+"city_co_516","San Andrés Sotavento","23670",,base.state_co_10,base.co
+"city_co_517","San Antero","23672",,base.state_co_10,base.co
+"city_co_518","San Bernardo Del Viento","23675",,base.state_co_10,base.co
+"city_co_519","San Carlos","23678",,base.state_co_10,base.co
+"city_co_520","San Pelayo","23686",,base.state_co_10,base.co
+"city_co_521","Tierralta","23807",,base.state_co_10,base.co
+"city_co_522","Valencia","23855",,base.state_co_10,base.co
+"city_co_523","Agua De Dios","25001",,base.state_co_11,base.co
+"city_co_524","Albán","25019",,base.state_co_11,base.co
+"city_co_525","Anapoima","25035",,base.state_co_11,base.co
+"city_co_526","Anolaima","25040",,base.state_co_11,base.co
+"city_co_527","Apulo","25599",,base.state_co_11,base.co
+"city_co_528","Arbeláez","25053",,base.state_co_11,base.co
+"city_co_529","Beltrán","25086",,base.state_co_11,base.co
+"city_co_530","Bituima","25095",,base.state_co_11,base.co
+"city_co_531","Bojacá","25099",,base.state_co_11,base.co
+"city_co_532","Cabrera","25120",,base.state_co_11,base.co
+"city_co_533","Cachipay","25123",,base.state_co_11,base.co
+"city_co_534","Cajicá","25126",,base.state_co_11,base.co
+"city_co_535","Caparrapí","25148",,base.state_co_11,base.co
+"city_co_536","Caqueza","25151",,base.state_co_11,base.co
+"city_co_537","Carmen De Carupa","25154",,base.state_co_11,base.co
+"city_co_538","Chaguaní","25168",,base.state_co_11,base.co
+"city_co_539","Chipaque","25178",,base.state_co_11,base.co
+"city_co_540","Choachí","25181",,base.state_co_11,base.co
+"city_co_541","Chocontá","25183",,base.state_co_11,base.co
+"city_co_542","Chía","25175",,base.state_co_11,base.co
+"city_co_543","Cogua","25200",,base.state_co_11,base.co
+"city_co_544","Cota","25214",,base.state_co_11,base.co
+"city_co_545","Cucunubá","25224",,base.state_co_11,base.co
+"city_co_546","El Colegio","25245",,base.state_co_11,base.co
+"city_co_547","El Peñón","25258",,base.state_co_11,base.co
+"city_co_548","El Rosal","25260",,base.state_co_11,base.co
+"city_co_549","Facatativá","25269",,base.state_co_11,base.co
+"city_co_550","Fomeque","25279",,base.state_co_11,base.co
+"city_co_551","Fosca","25281",,base.state_co_11,base.co
+"city_co_552","Funza","25286",,base.state_co_11,base.co
+"city_co_553","Fusagasugá","25290",,base.state_co_11,base.co
+"city_co_554","Fúquene","25288",,base.state_co_11,base.co
+"city_co_555","Gachala","25293",,base.state_co_11,base.co
+"city_co_556","Gachancipá","25295",,base.state_co_11,base.co
+"city_co_557","Gacheta","25297",,base.state_co_11,base.co
+"city_co_558","Gama","25299",,base.state_co_11,base.co
+"city_co_559","Girardot","25307",,base.state_co_11,base.co
+"city_co_560","Granada","25312",,base.state_co_11,base.co
+"city_co_561","Guachetá","25317",,base.state_co_11,base.co
+"city_co_562","Guaduas","25320",,base.state_co_11,base.co
+"city_co_563","Guasca","25322",,base.state_co_11,base.co
+"city_co_564","Guataquí","25324",,base.state_co_11,base.co
+"city_co_565","Guatavita","25326",,base.state_co_11,base.co
+"city_co_566","Guayabal De Siquima","25328",,base.state_co_11,base.co
+"city_co_567","Guayabetal","25335",,base.state_co_11,base.co
+"city_co_568","Gutiérrez","25339",,base.state_co_11,base.co
+"city_co_569","Jerusalén","25368",,base.state_co_11,base.co
+"city_co_570","Junín","25372",,base.state_co_11,base.co
+"city_co_571","La Calera","25377",,base.state_co_11,base.co
+"city_co_572","La Mesa","25386",,base.state_co_11,base.co
+"city_co_573","La Palma","25394",,base.state_co_11,base.co
+"city_co_574","La Peña","25398",,base.state_co_11,base.co
+"city_co_575","La Vega","25402",,base.state_co_11,base.co
+"city_co_576","Lenguazaque","25407",,base.state_co_11,base.co
+"city_co_577","Macheta","25426",,base.state_co_11,base.co
+"city_co_578","Madrid","25430",,base.state_co_11,base.co
+"city_co_579","Manta","25436",,base.state_co_11,base.co
+"city_co_580","Medina","25438",,base.state_co_11,base.co
+"city_co_581","Mosquera","25473",,base.state_co_11,base.co
+"city_co_582","Nariño","25483",,base.state_co_11,base.co
+"city_co_583","Nemocon","25486",,base.state_co_11,base.co
+"city_co_584","Nilo","25488",,base.state_co_11,base.co
+"city_co_585","Nimaima","25489",,base.state_co_11,base.co
+"city_co_586","Nocaima","25491",,base.state_co_11,base.co
+"city_co_587","Pacho","25513",,base.state_co_11,base.co
+"city_co_588","Paime","25518",,base.state_co_11,base.co
+"city_co_589","Pandi","25524",,base.state_co_11,base.co
+"city_co_590","Paratebueno","25530",,base.state_co_11,base.co
+"city_co_591","Pasca","25535",,base.state_co_11,base.co
+"city_co_592","Puerto Salgar","25572",,base.state_co_11,base.co
+"city_co_593","Puli","25580",,base.state_co_11,base.co
+"city_co_594","Quebradanegra","25592",,base.state_co_11,base.co
+"city_co_595","Quetame","25594",,base.state_co_11,base.co
+"city_co_596","Quipile","25596",,base.state_co_11,base.co
+"city_co_597","Ricaurte","25612",,base.state_co_11,base.co
+"city_co_598","San Antonio De Tequendama","25645",,base.state_co_11,base.co
+"city_co_599","San Bernardo","25649",,base.state_co_11,base.co
+"city_co_600","San Cayetano","25653",,base.state_co_11,base.co
+"city_co_601","San Francisco","25658",,base.state_co_11,base.co
+"city_co_602","San Juan De Río Seco","25662",,base.state_co_11,base.co
+"city_co_603","Sasaima","25718",,base.state_co_11,base.co
+"city_co_604","Sesquilé","25736",,base.state_co_11,base.co
+"city_co_605","Sibaté","25740",,base.state_co_11,base.co
+"city_co_606","Silvania","25743",,base.state_co_11,base.co
+"city_co_607","Simijaca","25745",,base.state_co_11,base.co
+"city_co_608","Soacha","25754",,base.state_co_11,base.co
+"city_co_609","Sopó","25758",,base.state_co_11,base.co
+"city_co_610","Subachoque","25769",,base.state_co_11,base.co
+"city_co_611","Suesca","25772",,base.state_co_11,base.co
+"city_co_612","Supatá","25777",,base.state_co_11,base.co
+"city_co_613","Susa","25779",,base.state_co_11,base.co
+"city_co_614","Sutatausa","25781",,base.state_co_11,base.co
+"city_co_615","Tabio","25785",,base.state_co_11,base.co
+"city_co_616","Tausa","25793",,base.state_co_11,base.co
+"city_co_617","Tena","25797",,base.state_co_11,base.co
+"city_co_618","Tenjo","25799",,base.state_co_11,base.co
+"city_co_619","Tibacuy","25805",,base.state_co_11,base.co
+"city_co_620","Tibirita","25807",,base.state_co_11,base.co
+"city_co_621","Tocaima","25815",,base.state_co_11,base.co
+"city_co_622","Tocancipá","25817",,base.state_co_11,base.co
+"city_co_623","Topaipi","25823",,base.state_co_11,base.co
+"city_co_624","Ubalá","25839",,base.state_co_11,base.co
+"city_co_625","Ubaque","25841",,base.state_co_11,base.co
+"city_co_626","Ubate","25843",,base.state_co_11,base.co
+"city_co_627","Une","25845",,base.state_co_11,base.co
+"city_co_628","Venecia","25506",,base.state_co_11,base.co
+"city_co_629","Vergara","25862",,base.state_co_11,base.co
+"city_co_630","Vianí","25867",,base.state_co_11,base.co
+"city_co_631","Villagomez","25871",,base.state_co_11,base.co
+"city_co_632","Villapinzón","25873",,base.state_co_11,base.co
+"city_co_633","Villeta","25875",,base.state_co_11,base.co
+"city_co_634","Viotá","25878",,base.state_co_11,base.co
+"city_co_635","Yacopí","25885",,base.state_co_11,base.co
+"city_co_636","Zipacon","25898",,base.state_co_11,base.co
+"city_co_637","Zipaquirá","25899",,base.state_co_11,base.co
+"city_co_638","Útica","25851",,base.state_co_11,base.co
+"city_co_639","Barranco Mina","94343",,base.state_co_30,base.co
+"city_co_640","Cacahual","94886",,base.state_co_30,base.co
+"city_co_641","Inírida","94001",,base.state_co_30,base.co
+"city_co_642","La Guadalupe","94885",,base.state_co_30,base.co
+"city_co_643","Mapiripan","94663",,base.state_co_30,base.co
+"city_co_644","Morichal","94888",,base.state_co_30,base.co
+"city_co_645","Pana Pana","94887",,base.state_co_30,base.co
+"city_co_646","Puerto Colombia","94884",,base.state_co_30,base.co
+"city_co_647","San Felipe","94883",,base.state_co_30,base.co
+"city_co_648","Calamar","95015",,base.state_co_31,base.co
+"city_co_649","El Retorno","95025",,base.state_co_31,base.co
+"city_co_650","Miraflores","95200",,base.state_co_31,base.co
+"city_co_651","San José Del Guaviare","95001",,base.state_co_31,base.co
+"city_co_652","Acevedo","41006",,base.state_co_13,base.co
+"city_co_653","Agrado","41013",,base.state_co_13,base.co
+"city_co_654","Aipe","41016",,base.state_co_13,base.co
+"city_co_655","Algeciras","41020",,base.state_co_13,base.co
+"city_co_656","Altamira","41026",,base.state_co_13,base.co
+"city_co_657","Baraya","41078",,base.state_co_13,base.co
+"city_co_658","Campoalegre","41132",,base.state_co_13,base.co
+"city_co_659","Colombia","41206",,base.state_co_13,base.co
+"city_co_660","Elías","41244",,base.state_co_13,base.co
+"city_co_661","Garzón","41298",,base.state_co_13,base.co
+"city_co_662","Gigante","41306",,base.state_co_13,base.co
+"city_co_663","Guadalupe","41319",,base.state_co_13,base.co
+"city_co_664","Hobo","41349",,base.state_co_13,base.co
+"city_co_665","Iquira","41357",,base.state_co_13,base.co
+"city_co_666","Isnos","41359",,base.state_co_13,base.co
+"city_co_667","La Argentina","41378",,base.state_co_13,base.co
+"city_co_668","La Plata","41396",,base.state_co_13,base.co
+"city_co_669","Neiva","41001",,base.state_co_13,base.co
+"city_co_670","Nátaga","41483",,base.state_co_13,base.co
+"city_co_671","Oporapa","41503",,base.state_co_13,base.co
+"city_co_672","Paicol","41518",,base.state_co_13,base.co
+"city_co_673","Palermo","41524",,base.state_co_13,base.co
+"city_co_674","Palestina","41530",,base.state_co_13,base.co
+"city_co_675","Pital","41548",,base.state_co_13,base.co
+"city_co_676","Pitalito","41551",,base.state_co_13,base.co
+"city_co_677","Rivera","41615",,base.state_co_13,base.co
+"city_co_678","Saladoblanco","41660",,base.state_co_13,base.co
+"city_co_679","San Agustín","41668",,base.state_co_13,base.co
+"city_co_680","Santa María","41676",,base.state_co_13,base.co
+"city_co_681","Suaza","41770",,base.state_co_13,base.co
+"city_co_682","Tarqui","41791",,base.state_co_13,base.co
+"city_co_683","Tello","41799",,base.state_co_13,base.co
+"city_co_684","Teruel","41801",,base.state_co_13,base.co
+"city_co_685","Tesalia","41797",,base.state_co_13,base.co
+"city_co_686","Timaná","41807",,base.state_co_13,base.co
+"city_co_687","Villavieja","41872",,base.state_co_13,base.co
+"city_co_688","Yaguará","41885",,base.state_co_13,base.co
+"city_co_689","Albania","44035",,base.state_co_14,base.co
+"city_co_690","Barrancas","44078",,base.state_co_14,base.co
+"city_co_691","Dibulla","44090",,base.state_co_14,base.co
+"city_co_692","Distraccion","44098",,base.state_co_14,base.co
+"city_co_693","El Molino","44110",,base.state_co_14,base.co
+"city_co_694","Fonseca","44279",,base.state_co_14,base.co
+"city_co_695","Hatonuevo","44378",,base.state_co_14,base.co
+"city_co_696","La Jagua Del Pilar","44420",,base.state_co_14,base.co
+"city_co_697","Maicao","44430",,base.state_co_14,base.co
+"city_co_698","Manaure","44560",,base.state_co_14,base.co
+"city_co_699","Riohacha","44001",,base.state_co_14,base.co
+"city_co_700","San Juan Del Cesar","44650",,base.state_co_14,base.co
+"city_co_701","Uribia","44847",,base.state_co_14,base.co
+"city_co_702","Urumita","44855",,base.state_co_14,base.co
+"city_co_703","Villanueva","44874",,base.state_co_14,base.co
+"city_co_704","Algarrobo","47030",,base.state_co_15,base.co
+"city_co_705","Aracataca","47053",,base.state_co_15,base.co
+"city_co_706","Ariguaní","47058",,base.state_co_15,base.co
+"city_co_707","Cerro San Antonio","47161",,base.state_co_15,base.co
+"city_co_708","Chibolo","47170",,base.state_co_15,base.co
+"city_co_709","Ciénaga","47189",,base.state_co_15,base.co
+"city_co_710","Concordia","47205",,base.state_co_15,base.co
+"city_co_711","El Banco","47245",,base.state_co_15,base.co
+"city_co_712","El Piñon","47258",,base.state_co_15,base.co
+"city_co_713","El Reten","47268",,base.state_co_15,base.co
+"city_co_714","Fundacion","47288",,base.state_co_15,base.co
+"city_co_715","Guamal","47318",,base.state_co_15,base.co
+"city_co_716","Nueva Granada","47460",,base.state_co_15,base.co
+"city_co_717","Pedraza","47541",,base.state_co_15,base.co
+"city_co_718","Pijiño Del Carmen","47545",,base.state_co_15,base.co
+"city_co_719","Pivijay","47551",,base.state_co_15,base.co
+"city_co_720","Plato","47555",,base.state_co_15,base.co
+"city_co_721","Pueblo Viejo","47570",,base.state_co_15,base.co
+"city_co_722","Remolino","47605",,base.state_co_15,base.co
+"city_co_723","Sabanas De San Angel","47660",,base.state_co_15,base.co
+"city_co_724","Salamina","47675",,base.state_co_15,base.co
+"city_co_725","San Sebastian De Buenavista","47692",,base.state_co_15,base.co
+"city_co_726","San Zenon","47703",,base.state_co_15,base.co
+"city_co_727","Santa Ana","47707",,base.state_co_15,base.co
+"city_co_728","Santa Barbara De Pinto","47720",,base.state_co_15,base.co
+"city_co_729","Santa Marta","47001",,base.state_co_15,base.co
+"city_co_730","Sitionuevo","47745",,base.state_co_15,base.co
+"city_co_731","Tenerife","47798",,base.state_co_15,base.co
+"city_co_732","Zapayan","47960",,base.state_co_15,base.co
+"city_co_733","Zona Bananera","47980",,base.state_co_15,base.co
+"city_co_734","Acacias","50006",,base.state_co_16,base.co
+"city_co_735","Barranca De Upia","50110",,base.state_co_16,base.co
+"city_co_736","Cabuyaro","50124",,base.state_co_16,base.co
+"city_co_737","Castilla La Nueva","50150",,base.state_co_16,base.co
+"city_co_738","Cumaral","50226",,base.state_co_16,base.co
+"city_co_739","El Calvario","50245",,base.state_co_16,base.co
+"city_co_740","El Castillo","50251",,base.state_co_16,base.co
+"city_co_741","El Dorado","50270",,base.state_co_16,base.co
+"city_co_742","Fuente De Oro","50287",,base.state_co_16,base.co
+"city_co_743","Granada","50313",,base.state_co_16,base.co
+"city_co_744","Guamal","50318",,base.state_co_16,base.co
+"city_co_745","La Macarena","50350",,base.state_co_16,base.co
+"city_co_746","La Uribe","50370",,base.state_co_16,base.co
+"city_co_747","Lejanías","50400",,base.state_co_16,base.co
+"city_co_748","Mapiripan","50325",,base.state_co_16,base.co
+"city_co_749","Mesetas","50330",,base.state_co_16,base.co
+"city_co_750","Puerto Concordia","50450",,base.state_co_16,base.co
+"city_co_751","Puerto Gaitán","50568",,base.state_co_16,base.co
+"city_co_752","Puerto Lleras","50577",,base.state_co_16,base.co
+"city_co_753","Puerto Lopez","50573",,base.state_co_16,base.co
+"city_co_754","Puerto Rico","50590",,base.state_co_16,base.co
+"city_co_755","Restrepo","50606",,base.state_co_16,base.co
+"city_co_756","San Carlos Guaroa","50680",,base.state_co_16,base.co
+"city_co_757","San Juan De Arama","50683",,base.state_co_16,base.co
+"city_co_758","San Juanito","50686",,base.state_co_16,base.co
+"city_co_759","San Luis De Cubarral","50223",,base.state_co_16,base.co
+"city_co_760","San Martín","50689",,base.state_co_16,base.co
+"city_co_761","Villavicencio","50001",,base.state_co_16,base.co
+"city_co_762","Vista Hermosa","50711",,base.state_co_16,base.co
+"city_co_763","Alban","52019",,base.state_co_17,base.co
+"city_co_764","Aldana","52022",,base.state_co_17,base.co
+"city_co_765","Ancuya","52036",,base.state_co_17,base.co
+"city_co_766","Arboleda","52051",,base.state_co_17,base.co
+"city_co_767","Barbacoas","52079",,base.state_co_17,base.co
+"city_co_768","Belen","52083",,base.state_co_17,base.co
+"city_co_769","Buesaco","52110",,base.state_co_17,base.co
+"city_co_770","Chachagui","52240",,base.state_co_17,base.co
+"city_co_771","Colon","52203",,base.state_co_17,base.co
+"city_co_772","Consaca","52207",,base.state_co_17,base.co
+"city_co_773","Contadero","52210",,base.state_co_17,base.co
+"city_co_774","Cuaspud","52224",,base.state_co_17,base.co
+"city_co_775","Cumbal","52227",,base.state_co_17,base.co
+"city_co_776","Cumbitara","52233",,base.state_co_17,base.co
+"city_co_777","Córdoba","52215",,base.state_co_17,base.co
+"city_co_778","El Charco","52250",,base.state_co_17,base.co
+"city_co_779","El Peñol","52254",,base.state_co_17,base.co
+"city_co_780","El Rosario","52256",,base.state_co_17,base.co
+"city_co_781","El Tablon De Gomez","52258",,base.state_co_17,base.co
+"city_co_782","El Tambo","52260",,base.state_co_17,base.co
+"city_co_783","Francisco Pizarro","52520",,base.state_co_17,base.co
+"city_co_784","Funes","52287",,base.state_co_17,base.co
+"city_co_785","Guachucal","52317",,base.state_co_17,base.co
+"city_co_786","Guaitarilla","52320",,base.state_co_17,base.co
+"city_co_787","Gualmatan","52323",,base.state_co_17,base.co
+"city_co_788","Iles","52352",,base.state_co_17,base.co
+"city_co_789","Imues","52354",,base.state_co_17,base.co
+"city_co_790","Ipiales","52356",,base.state_co_17,base.co
+"city_co_791","La Cruz","52378",,base.state_co_17,base.co
+"city_co_792","La Florida","52381",,base.state_co_17,base.co
+"city_co_793","La Llanada","52385",,base.state_co_17,base.co
+"city_co_794","La Tola","52390",,base.state_co_17,base.co
+"city_co_795","La Union","52399",,base.state_co_17,base.co
+"city_co_796","Leiva","52405",,base.state_co_17,base.co
+"city_co_797","Linares","52411",,base.state_co_17,base.co
+"city_co_798","Los Andes","52418",,base.state_co_17,base.co
+"city_co_799","Magui","52427",,base.state_co_17,base.co
+"city_co_800","Mallama","52435",,base.state_co_17,base.co
+"city_co_801","Mosquera","52473",,base.state_co_17,base.co
+"city_co_802","Nariño","52480",,base.state_co_17,base.co
+"city_co_803","Olaya Herrera","52490",,base.state_co_17,base.co
+"city_co_804","Ospina","52506",,base.state_co_17,base.co
+"city_co_805","Pasto","52001",,base.state_co_17,base.co
+"city_co_806","Policarpa","52540",,base.state_co_17,base.co
+"city_co_807","Potosí","52560",,base.state_co_17,base.co
+"city_co_808","Providencia","52565",,base.state_co_17,base.co
+"city_co_809","Puerres","52573",,base.state_co_17,base.co
+"city_co_810","Pupiales","52585",,base.state_co_17,base.co
+"city_co_811","Ricaurte","52612",,base.state_co_17,base.co
+"city_co_812","Roberto Payan","52621",,base.state_co_17,base.co
+"city_co_813","Samaniego","52678",,base.state_co_17,base.co
+"city_co_814","San Bernardo","52685",,base.state_co_17,base.co
+"city_co_815","San Lorenzo","52687",,base.state_co_17,base.co
+"city_co_816","San Pablo","52693",,base.state_co_17,base.co
+"city_co_817","San Pedro De Cartago","52694",,base.state_co_17,base.co
+"city_co_818","Sandoná","52683",,base.state_co_17,base.co
+"city_co_819","Santa Barbara","52696",,base.state_co_17,base.co
+"city_co_820","Santa Cruz","52699",,base.state_co_17,base.co
+"city_co_821","Sapuyes","52720",,base.state_co_17,base.co
+"city_co_822","Taminango","52786",,base.state_co_17,base.co
+"city_co_823","Tangua","52788",,base.state_co_17,base.co
+"city_co_824","Tumaco","52835",,base.state_co_17,base.co
+"city_co_825","Tuquerres","52838",,base.state_co_17,base.co
+"city_co_826","Yacuanquer","52885",,base.state_co_17,base.co
+"city_co_827","Abrego","54003",,base.state_co_18,base.co
+"city_co_828","Arboledas","54051",,base.state_co_18,base.co
+"city_co_829","Bochalema","54099",,base.state_co_18,base.co
+"city_co_830","Bucarasica","54109",,base.state_co_18,base.co
+"city_co_831","Cachirá","54128",,base.state_co_18,base.co
+"city_co_832","Chinácota","54172",,base.state_co_18,base.co
+"city_co_833","Chitagá","54174",,base.state_co_18,base.co
+"city_co_834","Convención","54206",,base.state_co_18,base.co
+"city_co_835","Cucutilla","54223",,base.state_co_18,base.co
+"city_co_836","Cácota","54125",,base.state_co_18,base.co
+"city_co_837","Cúcuta","54001",,base.state_co_18,base.co
+"city_co_838","Durania","54239",,base.state_co_18,base.co
+"city_co_839","El Carmen","54245",,base.state_co_18,base.co
+"city_co_840","El Tarra","54250",,base.state_co_18,base.co
+"city_co_841","El Zulia","54261",,base.state_co_18,base.co
+"city_co_842","Gramalote","54313",,base.state_co_18,base.co
+"city_co_843","Hacarí","54344",,base.state_co_18,base.co
+"city_co_844","Herrán","54347",,base.state_co_18,base.co
+"city_co_845","La Esperanza","54385",,base.state_co_18,base.co
+"city_co_846","La Playa","54398",,base.state_co_18,base.co
+"city_co_847","Labateca","54377",,base.state_co_18,base.co
+"city_co_848","Los Patios","54405",,base.state_co_18,base.co
+"city_co_849","Lourdes","54418",,base.state_co_18,base.co
+"city_co_850","Mutiscua","54480",,base.state_co_18,base.co
+"city_co_851","Ocaña","54498",,base.state_co_18,base.co
+"city_co_852","Pamplona","54518",,base.state_co_18,base.co
+"city_co_853","Pamplonita","54520",,base.state_co_18,base.co
+"city_co_854","Puerto Santander","54553",,base.state_co_18,base.co
+"city_co_855","Ragonvalia","54599",,base.state_co_18,base.co
+"city_co_856","Salazar","54660",,base.state_co_18,base.co
+"city_co_857","San Calixto","54670",,base.state_co_18,base.co
+"city_co_858","San Cayetano","54673",,base.state_co_18,base.co
+"city_co_859","Santiago","54680",,base.state_co_18,base.co
+"city_co_860","Sardinata","54720",,base.state_co_18,base.co
+"city_co_861","Silos","54743",,base.state_co_18,base.co
+"city_co_862","Teorama","54800",,base.state_co_18,base.co
+"city_co_863","Tibú","54810",,base.state_co_18,base.co
+"city_co_864","Toledo","54820",,base.state_co_18,base.co
+"city_co_865","Villa Caro","54871",,base.state_co_18,base.co
+"city_co_866","Villa Del Rosario","54874",,base.state_co_18,base.co
+"city_co_867","Colón","86219",,base.state_co_27,base.co
+"city_co_868","Mocoa","86001",,base.state_co_27,base.co
+"city_co_869","Orito","86320",,base.state_co_27,base.co
+"city_co_870","Puerto Asis","86568",,base.state_co_27,base.co
+"city_co_871","Puerto Caicedo","86569",,base.state_co_27,base.co
+"city_co_872","Puerto Guzman","86571",,base.state_co_27,base.co
+"city_co_873","Puerto Leguizamo","86573",,base.state_co_27,base.co
+"city_co_874","San Francisco","86755",,base.state_co_27,base.co
+"city_co_875","San Miguel","86757",,base.state_co_27,base.co
+"city_co_876","Santiago","86760",,base.state_co_27,base.co
+"city_co_877","Sibundoy","86749",,base.state_co_27,base.co
+"city_co_878","Valle Del Guamuez","86865",,base.state_co_27,base.co
+"city_co_879","Villa Garzon","86885",,base.state_co_27,base.co
+"city_co_880","Armenia","63001",,base.state_co_19,base.co
+"city_co_881","Buenavista","63111",,base.state_co_19,base.co
+"city_co_882","Calarca","63130",,base.state_co_19,base.co
+"city_co_883","Circasia","63190",,base.state_co_19,base.co
+"city_co_884","Cordoba","63212",,base.state_co_19,base.co
+"city_co_885","Filandia","63272",,base.state_co_19,base.co
+"city_co_886","Genova","63302",,base.state_co_19,base.co
+"city_co_887","La Tebaida","63401",,base.state_co_19,base.co
+"city_co_888","Montengro","63470",,base.state_co_19,base.co
+"city_co_889","Pijao","63548",,base.state_co_19,base.co
+"city_co_890","Quimbaya","63594",,base.state_co_19,base.co
+"city_co_891","Salento","63690",,base.state_co_19,base.co
+"city_co_892","Apía","66045",,base.state_co_20,base.co
+"city_co_893","Balboa","66075",,base.state_co_20,base.co
+"city_co_894","Belén De Umbría","66088",,base.state_co_20,base.co
+"city_co_895","Dosquebradas","66170",,base.state_co_20,base.co
+"city_co_896","Guática","66318",,base.state_co_20,base.co
+"city_co_897","La Celia","66383",,base.state_co_20,base.co
+"city_co_898","La Virginia","66400",,base.state_co_20,base.co
+"city_co_899","Marsella","66440",,base.state_co_20,base.co
+"city_co_900","Mistrató","66456",,base.state_co_20,base.co
+"city_co_901","Pereira","66001",,base.state_co_20,base.co
+"city_co_902","Pueblo Rico","66572",,base.state_co_20,base.co
+"city_co_903","Quinchia","66594",,base.state_co_20,base.co
+"city_co_904","Santa Rosa De Cabal","66682",,base.state_co_20,base.co
+"city_co_905","Santuario","66687",,base.state_co_20,base.co
+"city_co_906","Providencia Y Santa Catalina","88564",,base.state_co_28,base.co
+"city_co_907","San Andres","88001",,base.state_co_28,base.co
+"city_co_908","Aguada","68013",,base.state_co_21,base.co
+"city_co_909","Albania","68020",,base.state_co_21,base.co
+"city_co_910","Aratoca","68051",,base.state_co_21,base.co
+"city_co_911","Barbosa","68077",,base.state_co_21,base.co
+"city_co_912","Barichara","68079",,base.state_co_21,base.co
+"city_co_913","Barrancabermeja","68081",,base.state_co_21,base.co
+"city_co_914","Betulia","68092",,base.state_co_21,base.co
+"city_co_915","Bolívar","68101",,base.state_co_21,base.co
+"city_co_916","Bucaramanga","68001",,base.state_co_21,base.co
+"city_co_917","Cabrera","68121",,base.state_co_21,base.co
+"city_co_918","California","68132",,base.state_co_21,base.co
+"city_co_919","Capitanejo","68147",,base.state_co_21,base.co
+"city_co_920","Carcasí","68152",,base.state_co_21,base.co
+"city_co_921","Cepitá","68160",,base.state_co_21,base.co
+"city_co_922","Cerrito","68162",,base.state_co_21,base.co
+"city_co_923","Charalá","68167",,base.state_co_21,base.co
+"city_co_924","Charta","68169",,base.state_co_21,base.co
+"city_co_925","Chima","68176",,base.state_co_21,base.co
+"city_co_926","Chipatá","68179",,base.state_co_21,base.co
+"city_co_927","Cimitarra","68190",,base.state_co_21,base.co
+"city_co_928","Concepción","68207",,base.state_co_21,base.co
+"city_co_929","Confines","68209",,base.state_co_21,base.co
+"city_co_930","Contratación","68211",,base.state_co_21,base.co
+"city_co_931","Coromoro","68217",,base.state_co_21,base.co
+"city_co_932","Curití","68229",,base.state_co_21,base.co
+"city_co_933","El Carmen De Chucurí","68235",,base.state_co_21,base.co
+"city_co_934","El Guacamayo","68245",,base.state_co_21,base.co
+"city_co_935","El Peñón","68250",,base.state_co_21,base.co
+"city_co_936","El Playón","68255",,base.state_co_21,base.co
+"city_co_937","Encino","68264",,base.state_co_21,base.co
+"city_co_938","Enciso","68266",,base.state_co_21,base.co
+"city_co_939","Floridablanca","68276",,base.state_co_21,base.co
+"city_co_940","Florián","68271",,base.state_co_21,base.co
+"city_co_941","Galán","68296",,base.state_co_21,base.co
+"city_co_942","Gambita","68298",,base.state_co_21,base.co
+"city_co_943","Girón","68307",,base.state_co_21,base.co
+"city_co_944","Guaca","68318",,base.state_co_21,base.co
+"city_co_945","Guadalupe","68320",,base.state_co_21,base.co
+"city_co_946","Guapotá","68322",,base.state_co_21,base.co
+"city_co_947","Guavatá","68324",,base.state_co_21,base.co
+"city_co_948","Guepsa","68327",,base.state_co_21,base.co
+"city_co_949","Hato","68344",,base.state_co_21,base.co
+"city_co_950","Jesús María","68368",,base.state_co_21,base.co
+"city_co_951","Jordán","68370",,base.state_co_21,base.co
+"city_co_952","La Belleza","68377",,base.state_co_21,base.co
+"city_co_953","La Paz","68397",,base.state_co_21,base.co
+"city_co_954","Landázuri","68385",,base.state_co_21,base.co
+"city_co_955","Lebríja","68406",,base.state_co_21,base.co
+"city_co_956","Los Santos","68418",,base.state_co_21,base.co
+"city_co_957","Macaravita","68425",,base.state_co_21,base.co
+"city_co_958","Matanza","68444",,base.state_co_21,base.co
+"city_co_959","Mogotes","68464",,base.state_co_21,base.co
+"city_co_960","Molagavita","68468",,base.state_co_21,base.co
+"city_co_961","Málaga","68432",,base.state_co_21,base.co
+"city_co_962","Ocamonte","68498",,base.state_co_21,base.co
+"city_co_963","Oiba","68500",,base.state_co_21,base.co
+"city_co_964","Onzaga","68502",,base.state_co_21,base.co
+"city_co_965","Palmar","68522",,base.state_co_21,base.co
+"city_co_966","Palmas Del Socorro","68524",,base.state_co_21,base.co
+"city_co_967","Piedecuesta","68547",,base.state_co_21,base.co
+"city_co_968","Pinchote","68549",,base.state_co_21,base.co
+"city_co_969","Puente Nacional","68572",,base.state_co_21,base.co
+"city_co_970","Puerto Parra","68573",,base.state_co_21,base.co
+"city_co_971","Puerto Wilches","68575",,base.state_co_21,base.co
+"city_co_972","Páramo","68533",,base.state_co_21,base.co
+"city_co_973","Rionegro","68615",,base.state_co_21,base.co
+"city_co_974","Sabana De Torres","68655",,base.state_co_21,base.co
+"city_co_975","San Andrés","68669",,base.state_co_21,base.co
+"city_co_976","San Benito","68673",,base.state_co_21,base.co
+"city_co_977","San Gil","68679",,base.state_co_21,base.co
+"city_co_978","San Joaquín","68682",,base.state_co_21,base.co
+"city_co_979","San José De Miranda","68684",,base.state_co_21,base.co
+"city_co_980","San Miguel","68686",,base.state_co_21,base.co
+"city_co_981","San Vicente De Chucurí","68689",,base.state_co_21,base.co
+"city_co_982","Santa Bárbara","68705",,base.state_co_21,base.co
+"city_co_983","Santa Helena Del Opón","68720",,base.state_co_21,base.co
+"city_co_984","Simacota","68745",,base.state_co_21,base.co
+"city_co_985","Socorro","68755",,base.state_co_21,base.co
+"city_co_986","Suaita","68770",,base.state_co_21,base.co
+"city_co_987","Sucre","68773",,base.state_co_21,base.co
+"city_co_988","Surata","68780",,base.state_co_21,base.co
+"city_co_989","Tona","68820",,base.state_co_21,base.co
+"city_co_990","Valle De San José","68855",,base.state_co_21,base.co
+"city_co_991","Vetas","68867",,base.state_co_21,base.co
+"city_co_992","Villanueva","68872",,base.state_co_21,base.co
+"city_co_993","Vélez","68861",,base.state_co_21,base.co
+"city_co_994","Zapatoca","68895",,base.state_co_21,base.co
+"city_co_1119","Buenavista","70110",,base.state_co_22,base.co
+"city_co_995","Caimito","70124",,base.state_co_22,base.co
+"city_co_996","Chalán","70230",,base.state_co_22,base.co
+"city_co_997","Coloso","70204",,base.state_co_22,base.co
+"city_co_998","Corozal","70215",,base.state_co_22,base.co
+"city_co_999","Coveñas","70221",,base.state_co_22,base.co
+"city_co_1000","El Roble","70233",,base.state_co_22,base.co
+"city_co_1001","Galeras","70235",,base.state_co_22,base.co
+"city_co_1002","Guaranda","70265",,base.state_co_22,base.co
+"city_co_1003","La Unión","70400",,base.state_co_22,base.co
+"city_co_1004","Los Palmitos","70418",,base.state_co_22,base.co
+"city_co_1005","Majagual","70429",,base.state_co_22,base.co
+"city_co_1006","Morroa","70473",,base.state_co_22,base.co
+"city_co_1007","Ovejas","70508",,base.state_co_22,base.co
+"city_co_1008","Palmito","70523",,base.state_co_22,base.co
+"city_co_1009","Sampués","70670",,base.state_co_22,base.co
+"city_co_1010","San Benito Abad","70678",,base.state_co_22,base.co
+"city_co_1011","San Juan Betulia","70702",,base.state_co_22,base.co
+"city_co_1012","San Marcos","70708",,base.state_co_22,base.co
+"city_co_1013","San Onofre","70713",,base.state_co_22,base.co
+"city_co_1014","San Pedro","70717",,base.state_co_22,base.co
+"city_co_1015","Santiago De Tolú","70820",,base.state_co_22,base.co
+"city_co_1016","Sincelejo","70001",,base.state_co_22,base.co
+"city_co_1017","Sincé","70742",,base.state_co_22,base.co
+"city_co_1018","Sucre","70771",,base.state_co_22,base.co
+"city_co_1019","Tolú Viejo","70823",,base.state_co_22,base.co
+"city_co_1020","Alpujarra","73024",,base.state_co_23,base.co
+"city_co_1021","Alvarado","73026",,base.state_co_23,base.co
+"city_co_1022","Ambalema","73030",,base.state_co_23,base.co
+"city_co_1023","Anzoátegui","73043",,base.state_co_23,base.co
+"city_co_1024","Armero","73055",,base.state_co_23,base.co
+"city_co_1025","Ataco","73067",,base.state_co_23,base.co
+"city_co_1026","Cajamarca","73124",,base.state_co_23,base.co
+"city_co_1027","Carmen De Apicalá","73148",,base.state_co_23,base.co
+"city_co_1028","Casabianca","73152",,base.state_co_23,base.co
+"city_co_1029","Chaparral","73168",,base.state_co_23,base.co
+"city_co_1030","Coello","73200",,base.state_co_23,base.co
+"city_co_1031","Coyaima","73217",,base.state_co_23,base.co
+"city_co_1032","Cunday","73226",,base.state_co_23,base.co
+"city_co_1033","Dolores","73236",,base.state_co_23,base.co
+"city_co_1034","Espinal","73268",,base.state_co_23,base.co
+"city_co_1035","Falan","73270",,base.state_co_23,base.co
+"city_co_1036","Flandes","73275",,base.state_co_23,base.co
+"city_co_1037","Fresno","73283",,base.state_co_23,base.co
+"city_co_1038","Guamo","73319",,base.state_co_23,base.co
+"city_co_1039","Herveo","73347",,base.state_co_23,base.co
+"city_co_1040","Honda","73349",,base.state_co_23,base.co
+"city_co_1041","Ibague","73001",,base.state_co_23,base.co
+"city_co_1042","Icononzo","73352",,base.state_co_23,base.co
+"city_co_1043","Lerida","73408",,base.state_co_23,base.co
+"city_co_1044","Libano","73411",,base.state_co_23,base.co
+"city_co_1045","Mariquita","73443",,base.state_co_23,base.co
+"city_co_1046","Melgar","73449",,base.state_co_23,base.co
+"city_co_1047","Murillo","73461",,base.state_co_23,base.co
+"city_co_1048","Natagaima","73483",,base.state_co_23,base.co
+"city_co_1049","Ortega","73504",,base.state_co_23,base.co
+"city_co_1050","Palocabildo","73520",,base.state_co_23,base.co
+"city_co_1051","Piedras","73547",,base.state_co_23,base.co
+"city_co_1052","Planadas","73555",,base.state_co_23,base.co
+"city_co_1053","Prado","73563",,base.state_co_23,base.co
+"city_co_1054","Purificación","73585",,base.state_co_23,base.co
+"city_co_1055","Rioblanco","73616",,base.state_co_23,base.co
+"city_co_1056","Roncesvalles","73622",,base.state_co_23,base.co
+"city_co_1057","Rovira","73624",,base.state_co_23,base.co
+"city_co_1058","Saldaña","73671",,base.state_co_23,base.co
+"city_co_1059","San Antonio","73675",,base.state_co_23,base.co
+"city_co_1060","San Luis","73678",,base.state_co_23,base.co
+"city_co_1061","Santa Isabel","73686",,base.state_co_23,base.co
+"city_co_1062","Suárez","73770",,base.state_co_23,base.co
+"city_co_1063","Valle De San Juan","73854",,base.state_co_23,base.co
+"city_co_1064","Venadillo","73861",,base.state_co_23,base.co
+"city_co_1065","Villahermosa","73870",,base.state_co_23,base.co
+"city_co_1066","Villarrica","73873",,base.state_co_23,base.co
+"city_co_1067","Alcala","76020",,base.state_co_24,base.co
+"city_co_1068","Andalucía","76036",,base.state_co_24,base.co
+"city_co_1069","Ansermanuevo","76041",,base.state_co_24,base.co
+"city_co_1070","Argelia","76054",,base.state_co_24,base.co
+"city_co_1071","Bolívar","76100",,base.state_co_24,base.co
+"city_co_1072","Buenaventura","76109",,base.state_co_24,base.co
+"city_co_1073","Buga","76111",,base.state_co_24,base.co
+"city_co_1074","Bugalagrande","76113",,base.state_co_24,base.co
+"city_co_1075","Caicedonia","76122",,base.state_co_24,base.co
+"city_co_1076","Cali","76001",,base.state_co_24,base.co
+"city_co_1077","Calima","76126",,base.state_co_24,base.co
+"city_co_1078","Candelaria","76130",,base.state_co_24,base.co
+"city_co_1079","Cartago","76147",,base.state_co_24,base.co
+"city_co_1080","Dagua","76233",,base.state_co_24,base.co
+"city_co_1081","El Cairo","76246",,base.state_co_24,base.co
+"city_co_1082","El Cerrito","76248",,base.state_co_24,base.co
+"city_co_1083","El Dovio","76250",,base.state_co_24,base.co
+"city_co_1084","El Águila","76243",,base.state_co_24,base.co
+"city_co_1085","Florida","76275",,base.state_co_24,base.co
+"city_co_1086","Ginebra","76306",,base.state_co_24,base.co
+"city_co_1087","Guacarí","76318",,base.state_co_24,base.co
+"city_co_1088","Jamundí","76364",,base.state_co_24,base.co
+"city_co_1089","La Cumbre","76377",,base.state_co_24,base.co
+"city_co_1090","La Unión","76400",,base.state_co_24,base.co
+"city_co_1091","La Victoria","76403",,base.state_co_24,base.co
+"city_co_1092","Obando","76497",,base.state_co_24,base.co
+"city_co_1093","Palmira","76520",,base.state_co_24,base.co
+"city_co_1094","Pradera","76563",,base.state_co_24,base.co
+"city_co_1095","Restrepo","76606",,base.state_co_24,base.co
+"city_co_1096","Riofrio","76616",,base.state_co_24,base.co
+"city_co_1097","Roldanillo","76622",,base.state_co_24,base.co
+"city_co_1098","San Pedro","76670",,base.state_co_24,base.co
+"city_co_1099","Sevilla","76736",,base.state_co_24,base.co
+"city_co_1100","Toro","76823",,base.state_co_24,base.co
+"city_co_1101","Trujillo","76828",,base.state_co_24,base.co
+"city_co_1102","Tuluá","76834",,base.state_co_24,base.co
+"city_co_1103","Ulloa","76845",,base.state_co_24,base.co
+"city_co_1104","Versalles","76863",,base.state_co_24,base.co
+"city_co_1105","Vijes","76869",,base.state_co_24,base.co
+"city_co_1106","Yotoco","76890",,base.state_co_24,base.co
+"city_co_1107","Yumbo","76892",,base.state_co_24,base.co
+"city_co_1108","Zarzal","76895",,base.state_co_24,base.co
+"city_co_1109","Caruru","97161",,base.state_co_32,base.co
+"city_co_1110","Mitú","97001",,base.state_co_32,base.co
+"city_co_1111","Pacoa","97511",,base.state_co_32,base.co
+"city_co_1112","Papunahua","97777",,base.state_co_32,base.co
+"city_co_1113","Taraira","97666",,base.state_co_32,base.co
+"city_co_1114","Yavaraté","97889",,base.state_co_32,base.co
+"city_co_1115","Cumaribo","99773",,base.state_co_33,base.co
+"city_co_1116","La Primavera","99524",,base.state_co_33,base.co
+"city_co_1117","Puerto Carreño","99001",,base.state_co_33,base.co
+"city_co_1118","Santa Rosalía","99624",,base.state_co_33,base.co

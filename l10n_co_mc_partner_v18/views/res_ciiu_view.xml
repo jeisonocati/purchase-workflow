@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<record id="res_ciiu_form" model="ir.ui.view">
+		<field name="name">res.ciiu.form</field>
+		<field name="model">res.ciiu</field>
+		<field name="arch" type="xml">
+			<form string="CIIU" >	
+				<sheet>
+					<group>
+						<group>
+                            <field name="code"/>
+                            <field name="description"/>
+                            <field name="hasParent" invisible="hasDivision or hasSection" />
+                            <field name="parent" invisible="not hasParent"/>
+                            <field name="hasDivision" invisible="hasParent or hasSection" />
+						</group>
+						<group>
+                            <field name="division" invisible="not hasDivision"/>
+                            <field name="hasSection" invisible="hasDivision or hasParent" />
+                            <field name="section" invisible="not hasSection"/>
+                            <field name="type"/>
+                            <field name="name" />
+						</group>
+					</group>
+				</sheet>					
+			</form>
+		</field>
+	</record>
+
+	<record id="res_ciiu_tree" model="ir.ui.view">
+		<field name="name">res.ciiu.tree</field>
+		<field name="model">res.ciiu</field>
+		<field name="arch" type="xml">
+			<list string="CIIU" >
+                <field name="code"/>
+                <field name="name"/>
+                <field name="description"/>
+                <field name="type" invisible="1" />
+			</list>
+		</field>
+	</record>
+
+	<record id="action_res_ciiu" model="ir.actions.act_window">
+		<field name="name">CIIU</field>
+		<field name="res_model">res.ciiu</field>
+		<field name="view_mode">list,form</field>
+	</record>
+
+	<menuitem
+		id="res_menu_res_ciiu"
+		name="CIIU"
+		action="action_res_ciiu"
+		parent="contacts.menu_localisation"
+		sequence="5"
+		groups="base.group_system"/>
+
+</odoo>
